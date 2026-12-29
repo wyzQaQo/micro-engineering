@@ -1,68 +1,65 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { motion } from "motion/react";
 import { CheckCircledIcon } from "@radix-ui/react-icons";
 
-const features = ["cnc", "welding", "testing", "coating"];
+const features = ["cnc", "welding", "testing", "coating"] as const;
 
 export default function FactorySection() {
   const t = useTranslations("factory");
+  const locale = useLocale();
 
   return (
-    <section className="bg-[#0a0f1a] py-20 md:py-28">
+    <section className="cv-auto bg-[#0a0f1a] py-20 md:py-24">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 md:flex-row md:items-center md:px-8">
-        {/* Left: Image */}
-        <motion.div
-          initial={{ opacity: 0, x: -20 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="flex-1"
-        >
-          <div className="aspect-square overflow-hidden rounded-xl md:aspect-[4/3]">
+        {/* Left: Real CNC / Fabrication Image */}
+        <div className="flex-1">
+          <div className="aspect-[4/3] overflow-hidden rounded-2xl border border-[rgba(148,163,184,0.14)] bg-[#111827]">
             <img
-              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&auto=format&fit=crop&q=60"
-              alt="Factory CNC machining center"
+              src="/images/cnc-manufacturing.jpg"
+              alt={t("imageAlt")}
+              loading="lazy"
               className="h-full w-full object-cover"
             />
           </div>
-        </motion.div>
+        </div>
 
-        {/* Right: Text */}
-        <motion.div
-          initial={{ opacity: 0, x: 20 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="flex flex-1 flex-col gap-6"
-        >
+        {/* Right: Process Copy */}
+        <div className="flex flex-1 flex-col gap-5">
+          <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#f59e0b]">
+            {t("eyebrow")}
+          </p>
           <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
             {t("title")}
           </h2>
           <p className="leading-relaxed text-[#94a3b8]">{t("body")}</p>
 
-          <ul className="space-y-3">
+          <ul className="space-y-3 pt-1">
             {features.map((feature) => (
-              <li key={feature} className="flex items-center gap-3">
-                <CheckCircledIcon className="h-5 w-5 shrink-0 text-[#10b981]" />
-                <span className="text-[#94a3b8]">{t(`features.${feature}`)}</span>
+              <li key={feature} className="flex items-start gap-3">
+                <CheckCircledIcon
+                  className="mt-0.5 h-5 w-5 shrink-0 text-[#10b981]"
+                  aria-hidden="true"
+                />
+                <span className="text-sm text-[#cbd5e1]">
+                  {t(`features.${feature}`)}
+                </span>
               </li>
             ))}
           </ul>
 
-          <div>
+          <div className="pt-2">
             <Button
               asChild
               variant="outline"
               className="border-[#475569] text-white hover:bg-[#1a2332] hover:text-white"
             >
-              <Link href="/factory">{t("cta")}</Link>
+              <Link href={`/${locale}/about/`}>{t("cta")}</Link>
             </Button>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

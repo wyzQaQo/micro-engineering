@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "title": "100Attach | Tiltrotator hidráulico y desbrozadora forestal",
+    "description": "Tiltrotators hidráulicos (1,8-8 t), trituradoras forestales para minicargadora, martillos y ahoyadores. Cotización directa de ingeniería en 100Attach."
+  },
+  "nav": {
+    "products": "Implementos",
+    "allProducts": "Todos los implementos",
+    "blueOceanGroup": "Líneas especializadas",
+    "coreGroup": "Catálogo hidráulico",
+    "industries": "Sectores",
+    "solutions": "Guía de selección",
+    "about": "Calidad y pruebas",
+    "contact": "Contacto",
+    "getQuote": "Solicitar cotización",
+    "language": "Idioma"
+  },
+  "hero": {
+    "eyebrow": "IMPLEMENTOS HIDRÁULICOS PARA MINIEXCAVADORAS 1,8–8 T Y MINICARGADORAS",
+    "headline": "Tiltrotators hidráulicos, trituradoras forestales e implementos",
+    "subtext": "Implementos mecanizados en acero antidesgaste y probados en banco de presión hidráulica antes del embarque. Ajuste técnico directo para portadores Kubota, Bobcat, Takeuchi, CAT, JCB y Komatsu.",
+    "ctaPrimary": "Ver implementos",
+    "ctaSecondary": "Solicitar cotización",
+    "imageAlt": "Miniexcavadora compacta trabajando con implemento hidráulico en obra civil"
+  },
+  "trustBar": {
+    "text": "Enganches por bulones, sistemas S30 / S40 / S45 y placa universal SAE para las principales marcas de maquinaria"
+  },
+  "featuredBlueOcean": {
+    "eyebrow": "SERIES ESPECIALIZADAS DE ALTA PRODUCTIVIDAD",
+    "title": "Soluciones hidráulicas de precisión para flotas modernas",
+    "subtitle": "Diseñadas para contratistas de canalización, perfilado de taludes y limpieza forestal que buscan mayor rendimiento sin cambiar de portador.",
+    "badge": "Nueva serie",
+    "carrierLabel": "Portador",
+    "flowLabel": "Caudal hidráulico",
+    "pressureLabel": "Presión máx.",
+    "viewSpecs": "Ver ficha técnica",
+    "requestMatch": "Confirmar acople"
+  },
+  "categories": {
+    "title": "Catálogo completo de implementos",
+    "subtitle": "Filtre por familia para consultar tonelaje del portador, caudal auxiliar requerido y medidas de enganche.",
+    "allCategories": "Todas las series",
+    "tiltrotators": "Tiltrotators hidráulicos",
+    "forestryMulchers": "Trituradoras forestales",
+    "earthAuger": "Ahoyador hidráulico",
+    "hydraulicBreaker": "Martillo hidráulico",
+    "grapple": "Pinza giratoria",
+    "brushCutter": "Desbrozadora hidráulica",
+    "trencher": "Zanjadora hidráulica",
+    "quickCoupler": "Enganche rápido",
+    "ripper": "Ripper de excavadora",
+    "compactorPlate": "Placa compactadora",
+    "viewSeries": "Ver especificaciones",
+    "browseAll": "Explorar catálogo completo"
+  },
+  "whyChooseUs": {
+    "eyebrow": "ESTÁNDARES DE INGENIERÍA",
+    "title": "Diseñados para circuitos auxiliares. Probados bajo carga.",
+    "body": "Cada cuerpo de tiltrotator, tambor forestal y chasis de martillo se mecaniza en centros CNC, se fabrica con acero antidesgaste NM400/Hardox y supera pruebas de caudal y presión antes del embalaje. Entregamos planos de bulones y ajuste hidráulico con cada pedido.",
+    "cta": "Revisar control de calidad",
+    "stats": {
+      "carrierRange": "Rango de portadores",
+      "carrierRangeValue": "1,5–12 t",
+      "pressureTest": "Prueba en banco",
+      "pressureTestValue": "100 %",
+      "quoteTurnaround": "Respuesta técnica",
+      "quoteTurnaroundValue": "24 h",
+      "compliance": "Expediente técnico",
+      "complianceValue": "CE 2006/42/CE"
+    }
+  },
+  "industries": {
+    "title": "Aplicaciones por sector",
+    "subtitle": "Paquetes de implementos hidráulicos para contratistas de obra civil, brigadas forestales, paisajismo y demolición.",
+    "construction": "Obra civil y canalización",
+    "forestry": "Silvicultura y desbroce",
+    "landscaping": "Nivelación y paisajismo",
+    "demolition": "Demolición selectiva",
+    "agriculture": "Cercado y agricultura",
+    "roadMaintenance": "Mantenimiento vial",
+    "explore": "Ver guía de aplicación"
+  },
+  "factory": {
+    "eyebrow": "FABRICACIÓN Y VERIFICACIÓN",
+    "title": "Tolerancias consistentes y pruebas previas al embarque",
+    "body": "El rendimiento en obra depende de la concentricidad de alojamientos, el equilibrado del rotor y la limpieza del circuito hidráulico. Cada unidad pasa control dimensional, inspección de soldadura y prueba de presión en circuito cerrado antes de su embalaje de exportación.",
+    "imageAlt": "Estación de mecanizado CNC y soldadura estructural para implementos hidráulicos de excavadora",
+    "features": {
+      "cnc": "Mandrinado CNC para enganches S30/S40/S45 y bulones OEM",
+      "welding": "Soldadura estructural sobre planchas antidesgaste NM400/Hardox",
+      "testing": "Prueba 100 % de caudal, válvula de alivio y estanqueidad",
+      "coating": "Granallado, imprimación anticorrosiva y embalaje de exportación"
+    },
+    "cta": "Ver proceso de calidad"
+  },
+  "standards": {
+    "title": "Documentación técnica de exportación",
+    "subtitle": "Documentación verificable incluida en cada despacho, basada en datos reales de ingeniería.",
+    "item1Title": "Directiva de Máquinas CE",
+    "item1Desc": "Declaración de conformidad y manual de seguridad conforme a 2006/42/CE bajo pedido.",
+    "item2Title": "Registro de prueba hidráulica",
+    "item2Desc": "Informe de presión, caudal y estanqueidad vinculado al número de serie del equipo.",
+    "item3Title": "Verificación de enganche",
+    "item3Desc": "Validación CAD de diámetro de bulón, ancho de brazo y distancia entre centros antes de fabricar.",
+    "item4Title": "Repuestos y kits de sellos",
+    "item4Desc": "Dientes de carburo, punteros y kits de retenes disponibles para pedidos de mantenimiento."
+  },
+  "faq": {
+    "title": "Preguntas técnicas de selección",
+    "subtitle": "Verificaciones clave antes de instalar tiltrotators hidráulicos y trituradoras forestales en equipos compactos.",
+    "q1": "¿Qué circuitos auxiliares requiere un tiltrotator hidráulico de 1,8 a 8 t?",
+    "a1": "La mayoría de las miniexcavadoras de 1,8 a 8 t operan nuestras series TR-30 y TR-60 mediante un circuito auxiliar de doble efecto con bloque proporcional, o con dos circuitos auxiliares independientes (rotación 360° e inclinación ±40°). Indíquenos su modelo y caudal en L/min.",
+    "q2": "¿La trituradora forestal FM-1500 requiere alto caudal (High-Flow) y línea de drenaje?",
+    "a2": "Sí. Para triturar ramas de hasta 180 mm con máximo par recomendamos 85–150 L/min a 200–250 bar junto con línea de drenaje directo al tanque. También ofrecemos configuración de caudal estándar (65–85 L/min) para maleza ligera.",
+    "q3": "¿Cómo confirman la compatibilidad con Kubota, Bobcat, Takeuchi, CAT o JCB?",
+    "a3": "Envíenos marca, modelo exacto y tipo de enganche (bulones directos, S30, S40, S45, Lehnhoff MS03/MS08 o placa universal SAE). Nuestro equipo técnico emite una hoja de cotas para su aprobación antes de producción.",
+    "q4": "¿Qué consumibles conviene incluir en el pedido inicial de flota?",
+    "a4": "Para trituradoras forestales recomendamos un juego adicional de dientes de carburo, pernos y correas. Para martillos y tiltrotators sugerimos kits de sellos, acoples rápidos cara plana y punteros."
+  },
+  "ctaSection": {
+    "title": "¿Necesita una cotización compatible con su flota?",
+    "body": "Indíquenos el modelo de máquina, caudal auxiliar (L/min o GPM) y tipo de enganche. Nuestro equipo técnico responde en menos de 24 horas con ficha de compatibilidad y precio FOB/CIF.",
+    "cta": "Abrir formulario RFQ",
+    "whatsapp": "WhatsApp directo: +1 (786) 408-2951",
+    "email": "Correo: sales@100attach.com"
+  },
+  "quickRfq": {
+    "triggerLabel": "Cotización rápida",
+    "title": "Mesa técnica directa",
+    "subtitle": "Consulte directamente compatibilidad de bulones, caudal hidráulico y precios FOB/CIF.",
+    "emailLabel": "Correo técnico de ventas",
+    "whatsappLabel": "WhatsApp técnico",
+    "responseNote": "Respuesta habitual en menos de 24 horas hábiles",
+    "openFullForm": "Abrir formulario RFQ completo",
+    "close": "Cerrar"
+  },
+  "rfqForm": {
+    "title": "Solicitar cotización técnica",
+    "subtitle": "Compártanos los datos de su máquina portadora y el implemento requerido. Verificamos geometría de bulones y caudal antes de cotizar.",
+    "nameLabel": "Nombre completo",
+    "namePlaceholder": "Carlos Mendoza",
+    "companyLabel": "Empresa / Contratista",
+    "companyPlaceholder": "Obras Civiles del Sur S.A.",
+    "emailLabel": "Correo corporativo",
+    "emailPlaceholder": "compras@empresa.com",
+    "emailError": "Ingrese una dirección de correo corporativo válida.",
+    "productLabel": "Implemento de interés",
+    "carrierLabel": "Marca, modelo y tonelaje del portador",
+    "carrierPlaceholder": "ej. Kubota KX057-5 (5,5 t), enganche S40, caudal 75 L/min",
+    "quantityLabel": "Cantidad estimada y puerto",
+    "quantityPlaceholder": "ej. 2 unidades, CIF Valencia o Veracruz",
+    "notesLabel": "Especificaciones hidráulicas y detalles del proyecto",
+    "notesPlaceholder": "Indique tipo de enganche (bulones / S30 / S40 / S45 / SAE), caudal auxiliar, línea de drenaje o requerimientos especiales.",
+    "submit": "Preparar solicitud técnica",
+    "submitMailNote": "Al confirmar se genera un resumen técnico listo para enviar a sales@100attach.com o por WhatsApp.",
+    "successTitle": "Resumen técnico listo para enviar",
+    "successBody": "Seleccione su canal directo preferido para enviar esta especificación a nuestro equipo:",
+    "sendEmailCta": "Enviar por correo (sales@100attach.com)",
+    "sendWhatsAppCta": "Enviar por WhatsApp (+1 (786) 408-2951)",
+    "resetCta": "Editar datos de consulta",
+    "requiredError": "Este campo es obligatorio."
+  },
+  "productDetail": {
+    "backToCatalog": "Volver a todos los implementos",
+    "specsTitle": "Especificaciones de ingeniería",
+    "featuresTitle": "Características estructurales e hidráulicas",
+    "applicationsTitle": "Aplicaciones de campo",
+    "selectionTitle": "Lista de verificación hidráulica y de acople",
+    "relatedTitle": "Otros implementos hidráulicos",
+    "quoteThis": "Cotizar este modelo",
+    "whatsappThis": "Consultar por WhatsApp",
+    "specParam": "Parámetro",
+    "specValue": "Especificación"
+  },
+  "footer": {
+    "tagline": "Tiltrotators hidráulicos, trituradoras forestales para minicargadora e implementos compactos para contratistas y distribuidores.",
+    "products": "Implementos",
+    "company": "Ingeniería y soporte",
+    "contact": "Ventas directas",
+    "copyright": "100Attach / Micro Engineering Machinery. Todos los derechos reservados.",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de servicio",
+    "emailLabel": "Correo",
+    "whatsappLabel": "WhatsApp",
+    "exportNote": "Exportación global (opciones FOB / CIF / DDP)"
+  }
+}

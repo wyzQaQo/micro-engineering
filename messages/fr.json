@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "title": "100Attach | Tiltrotateur hydraulique & broyeur forestier",
+    "description": "Tiltrotateurs hydrauliques (1,8–8 t), broyeurs forestiers pour chargeuses compactes, BRH et tarières. Devis technique direct auprès de 100Attach."
+  },
+  "nav": {
+    "products": "Équipements",
+    "allProducts": "Tous les équipements",
+    "blueOceanGroup": "Séries spécialisées",
+    "coreGroup": "Gamme hydraulique",
+    "industries": "Secteurs",
+    "solutions": "Guide de choix",
+    "about": "Qualité & Essais",
+    "contact": "Contact",
+    "getQuote": "Demander un devis",
+    "language": "Langue"
+  },
+  "hero": {
+    "eyebrow": "ACCESSOIRES HYDRAULIQUES POUR MINI-PELLES 1,8–8 T ET CHARGEUSES",
+    "headline": "Tiltrotateurs hydrauliques, broyeurs forestiers & accessoires",
+    "subtext": "Accessoires usinés en acier anti-abrasion et testés sous pression hydraulique avant expédition. Adaptation technique directe pour porteurs Kubota, Bobcat, Takeuchi, CAT, JCB et Komatsu.",
+    "ctaPrimary": "Voir la gamme",
+    "ctaSecondary": "Demander un devis",
+    "imageAlt": "Mini-pelle équipée d'un accessoire hydraulique en service sur un chantier de travaux publics"
+  },
+  "trustBar": {
+    "text": "Attaches axes, interfaces S30 / S40 / S45 et platines universelles SAE adaptées aux principaux porteurs"
+  },
+  "featuredBlueOcean": {
+    "eyebrow": "SÉRIES SPÉCIALISÉES HAUTE RENTABILITÉ",
+    "title": "Solutions hydrauliques dédiées aux chantiers exigeants",
+    "subtitle": "Conçues pour les entreprises de VRD, d’aménagement paysager et de débroussaillage forestier souhaitant accroître la polyvalence de leurs porteurs compacts.",
+    "badge": "Nouvelle série",
+    "carrierLabel": "Porteur",
+    "flowLabel": "Débit hydraulique",
+    "pressureLabel": "Pression max.",
+    "viewSpecs": "Consulter la fiche",
+    "requestMatch": "Vérifier la compatibilité"
+  },
+  "categories": {
+    "title": "Catalogue complet d’accessoires",
+    "subtitle": "Filtrez par famille pour comparer le tonnage porteur, le débit hydraulique auxiliaire requis et les dimensions d’attache.",
+    "allCategories": "Toutes les séries",
+    "tiltrotators": "Tiltrotateurs hydrauliques",
+    "forestryMulchers": "Broyeurs forestiers",
+    "earthAuger": "Tarière hydraulique",
+    "hydraulicBreaker": "Brise-roche hydraulique",
+    "grapple": "Grappin rotatif",
+    "brushCutter": "Débroussailleuse hydraulique",
+    "trencher": "Trancheuse hydraulique",
+    "quickCoupler": "Attache rapide",
+    "ripper": "Dent de déroctage",
+    "compactorPlate": "Plaque vibrante",
+    "viewSeries": "Voir les spécifications",
+    "browseAll": "Parcourir tout le catalogue"
+  },
+  "whyChooseUs": {
+    "eyebrow": "EXIGENCES D’INGÉNIERIE",
+    "title": "Conçus pour les circuits auxiliaires. Testés en charge.",
+    "body": "Chaque corps de tiltrotateur, rotor de broyeur et bâti de BRH est alésé en commande numérique, assemblé en acier NM400/Hardox et contrôlé sur banc d’essai hydraulique avant mise en caisse. Nous fournissons les plans d’axes et schémas de pression avec chaque commande.",
+    "cta": "Découvrir le contrôle qualité",
+    "stats": {
+      "carrierRange": "Plage de porteurs",
+      "carrierRangeValue": "1,5–12 t",
+      "pressureTest": "Contrôle banc d’essai",
+      "pressureTestValue": "100 %",
+      "quoteTurnaround": "Délai de réponse",
+      "quoteTurnaroundValue": "24 h",
+      "compliance": "Dossier technique",
+      "complianceValue": "CE 2006/42/CE"
+    }
+  },
+  "industries": {
+    "title": "Applications sectorielles",
+    "subtitle": "Ensembles d’accessoires adaptés aux entreprises de VRD, collectivités, équipes forestières et spécialistes de la démolition.",
+    "construction": "VRD & Génie civil",
+    "forestry": "Forêt & Débroussaillage",
+    "landscaping": "Nivellement & Paysage",
+    "demolition": "Démolition sélective",
+    "agriculture": "Clôture & Agriculture",
+    "roadMaintenance": "Entretien routier",
+    "explore": "Voir les applications"
+  },
+  "factory": {
+    "eyebrow": "FABRICATION & CONTRÔLE",
+    "title": "Tolérances maîtrisées et vérification avant expédition",
+    "body": "La fiabilité sur chantier repose sur la concentricité des alésages, l’équilibrage du rotor et la propreté des circuits hydrauliques. Chaque unité fait l’objet d’un contrôle dimensionnel, d’une inspection des soudures et d’un essai sous pression avant expédition export.",
+    "imageAlt": "Centre d'usinage CNC et poste de soudure industrielle pour accessoires hydrauliques de pelle",
+    "features": {
+      "cnc": "Alésage CNC pour attaches S30/S40/S45 et axes OEM",
+      "welding": "Soudure structurelle sur tôles d’usure NM400/Hardox",
+      "testing": "Essai 100 % débit, limiteur de pression et étanchéité",
+      "coating": "Grenaillage, apprêt anticorrosion et caisse export"
+    },
+    "cta": "Voir le processus qualité"
+  },
+  "standards": {
+    "title": "Documentation technique export",
+    "subtitle": "Des documents techniques vérifiables remis pour chaque expédition, sans allégations infondées.",
+    "item1Title": "Directive Machines CE",
+    "item1Desc": "Déclaration de conformité et manuel de sécurité alignés sur la directive 2006/42/CE à la commande.",
+    "item2Title": "Rapport d’essai hydraulique",
+    "item2Desc": "Relevé de pression, débit et étanchéité rattaché au numéro de série de chaque accessoire.",
+    "item3Title": "Validation d’attache",
+    "item3Desc": "Contrôle CAO du diamètre d’axe, de la largeur de balancier et de l’entraxe avant production.",
+    "item4Title": "Pièces d’usure & joints",
+    "item4Desc": "Dents carbure, pointes de BRH et kits de joints disponibles pour vos lots de maintenance."
+  },
+  "faq": {
+    "title": "Questions techniques de sélection",
+    "subtitle": "Points essentiels à vérifier avant de raccorder un tiltrotateur ou un broyeur forestier à votre porteur.",
+    "q1": "Quels circuits auxiliaires faut-il prévoir pour un tiltrotateur 1,8–8 t ?",
+    "a1": "La majorité des mini-pelles 1,8–8 t pilotent nos séries TR-30 et TR-60 via un circuit auxiliaire double effet associé à un bloc proportionnel, ou via deux lignes auxiliaires dédiées (rotation 360° et inclinaison ±40°). Communiquez-nous votre modèle et débit en L/min.",
+    "q2": "Le broyeur forestier FM-1500 nécessite-t-il un circuit haut débit et un drain de carter ?",
+    "a2": "Oui. Pour broyer efficacement des branches jusqu’à 180 mm, nous recommandons 85 à 150 L/min sous 200–250 bar avec une ligne de drain basse pression reliée directement au réservoir. Une configuration débit standard (65–85 L/min) existe pour le débroussaillage léger.",
+    "q3": "Comment validez-vous la compatibilité avec Kubota, Bobcat, Takeuchi, CAT ou JCB ?",
+    "a3": "Indiquez-nous la marque, le modèle exact et le type d’attache (axes directs, S30, S40, S45, Lehnhoff MS03/MS08 ou platine SAE). Notre bureau technique vous transmet une fiche de cotes à valider avant fabrication.",
+    "q4": "Quelles pièces de rechange recommandez-vous lors de la première commande ?",
+    "a4": "Pour les broyeurs forestiers, nous conseillons un jeu de dents carbure, boulons et courroies. Pour les BRH et tiltrotateurs, prévoyez des kits de joints, coupleurs face plane et outils de rechange."
+  },
+  "ctaSection": {
+    "title": "Besoin d’un devis compatible avec votre parc ?",
+    "body": "Transmettez-nous votre modèle de porteur, le débit auxiliaire (L/min) et le type d’attache. Notre équipe technique vous répond sous 24 heures avec fiche technique et tarif FOB/CIF.",
+    "cta": "Ouvrir la demande de devis",
+    "whatsapp": "WhatsApp direct : +1 (786) 408-2951",
+    "email": "E-mail : sales@100attach.com"
+  },
+  "quickRfq": {
+    "triggerLabel": "Devis rapide",
+    "title": "Bureau technique direct",
+    "subtitle": "Échangez directement avec notre équipe pour la compatibilité d’attache, le débit et les prix FOB/CIF.",
+    "emailLabel": "E-mail ingénierie & ventes",
+    "whatsappLabel": "WhatsApp technique",
+    "responseNote": "Réponse habituelle sous 24 heures ouvrées",
+    "openFullForm": "Formulaire de devis complet",
+    "close": "Fermer"
+  },
+  "rfqForm": {
+    "title": "Demander un devis technique",
+    "subtitle": "Renseignez les caractéristiques de votre porteur. Nous validons l’attache et les débits hydrauliques avant chiffrage.",
+    "nameLabel": "Nom complet",
+    "namePlaceholder": "Julien Laurent",
+    "companyLabel": "Société / Entreprise",
+    "companyPlaceholder": "Laurent Travaux Publics SAS",
+    "emailLabel": "E-mail professionnel",
+    "emailPlaceholder": "achats@entreprise.fr",
+    "emailError": "Veuillez saisir une adresse e-mail professionnelle valide.",
+    "productLabel": "Accessoire recherché",
+    "carrierLabel": "Marque, modèle et tonnage du porteur",
+    "carrierPlaceholder": "ex. Kubota KX057-5 (5,5 t), attache S40, débit 75 L/min",
+    "quantityLabel": "Quantité et port de destination",
+    "quantityPlaceholder": "ex. 2 unités, CIF Le Havre ou Marseille",
+    "notesLabel": "Spécifications hydrauliques et remarques",
+    "notesPlaceholder": "Précisez le type d’attache (axes / S30 / S40 / S45 / SAE), le débit auxiliaire, le drain de carter ou vos exigences spécifiques.",
+    "submit": "Préparer la demande technique",
+    "submitMailNote": "La validation génère un récapitulatif prêt à envoyer à sales@100attach.com ou via WhatsApp.",
+    "successTitle": "Récapitulatif prêt à l’envoi",
+    "successBody": "Choisissez votre canal direct pour transmettre votre demande technique à notre équipe :",
+    "sendEmailCta": "Envoyer par e-mail (sales@100attach.com)",
+    "sendWhatsAppCta": "Envoyer par WhatsApp (+1 (786) 408-2951)",
+    "resetCta": "Modifier les informations",
+    "requiredError": "Ce champ est obligatoire."
+  },
+  "productDetail": {
+    "backToCatalog": "Retour à tous les équipements",
+    "specsTitle": "Spécifications techniques",
+    "featuresTitle": "Points forts structurels & hydrauliques",
+    "applicationsTitle": "Applications terrain visées",
+    "selectionTitle": "Liste de contrôle porteur & hydraulique",
+    "relatedTitle": "Autres accessoires hydrauliques",
+    "quoteThis": "Demander un devis pour ce modèle",
+    "whatsappThis": "Poser une question sur WhatsApp",
+    "specParam": "Paramètre",
+    "specValue": "Spécification"
+  },
+  "footer": {
+    "tagline": "Tiltrotateurs hydrauliques, broyeurs forestiers pour chargeuses compactes et accessoires pour mini-pelles dédiés aux professionnels.",
+    "products": "Équipements",
+    "company": "Ingénierie & Support",
+    "contact": "Service commercial direct",
+    "copyright": "100Attach / Micro Engineering Machinery. Tous droits réservés.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d’utilisation",
+    "emailLabel": "E-mail",
+    "whatsappLabel": "WhatsApp",
+    "exportNote": "Expédition export internationale (options FOB / CIF / DDP)"
+  }
+}

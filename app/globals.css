@@ -4,6 +4,11 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* 1. 跨文档视图过渡（GoogleChrome/modern-web-guidance） */
+@view-transition {
+  navigation: auto;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -68,6 +73,8 @@
 }
 
 :root {
+  /* 4. 支持 <details> 关键字高度平滑插值 */
+  interpolate-size: allow-keywords;
   --background: #0a0f1a;
   --foreground: #f1f5f9;
   --card: #111827;
@@ -79,12 +86,12 @@
   --secondary: #1a2332;
   --secondary-foreground: #f1f5f9;
   --muted: #1e293b;
-  --muted-foreground: #64748b;
+  --muted-foreground: #94a3b8;
   --accent: #1a2332;
   --accent-foreground: #f1f5f9;
   --destructive: #ef4444;
-  --border: rgba(148, 163, 184, 0.1);
-  --input: rgba(148, 163, 184, 0.15);
+  --border: rgba(148, 163, 184, 0.14);
+  --input: rgba(148, 163, 184, 0.2);
   --ring: #f59e0b;
   --chart-1: #f59e0b;
   --chart-2: #3b82f6;
@@ -114,12 +121,12 @@
   --secondary: #1a2332;
   --secondary-foreground: #f1f5f9;
   --muted: #1e293b;
-  --muted-foreground: #64748b;
+  --muted-foreground: #94a3b8;
   --accent: #1a2332;
   --accent-foreground: #f1f5f9;
   --destructive: #ef4444;
-  --border: rgba(148, 163, 184, 0.1);
-  --input: rgba(148, 163, 184, 0.15);
+  --border: rgba(148, 163, 184, 0.14);
+  --input: rgba(148, 163, 184, 0.2);
   --ring: #f59e0b;
   --chart-1: #f59e0b;
   --chart-2: #3b82f6;
@@ -145,6 +152,135 @@
   }
   html {
     @apply font-sans;
+    scroll-behavior: smooth;
+  }
+  /* 2. 现代标题平衡换行与正文防孤字排版 */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  /* 5. 多行文本框自适应内容高度与延迟表单校验样式 */
+  textarea {
+    field-sizing: content;
+    min-height: 6.5rem;
+  }
+  input:user-invalid,
+  textarea:user-invalid,
+  select:user-invalid {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.45);
+  }
+  .form-field:has(:user-invalid) .field-error-hint {
+    display: block;
+  }
+}
+
+/* 3. 非首屏区段渲染跳过优化 */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* 4. 原生 <details> 平滑展开过渡 */
+details.mwg-details::details-content {
+  block-size: 0;
+  overflow: clip;
+  transition: block-size 0.32s ease, content-visibility 0.32s allow-discrete;
+}
+
+details.mwg-details[open]::details-content {
+  block-size: auto;
+}
+
+/* 6. 卡片内联尺寸容器查询（不应用于含 fixed 子元素的父级） */
+.cq-card {
+  container-type: inline-size;
+}
+
+@container (min-width: 24rem) {
+  .cq-spec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 7a. 纯 CSS 滚动驱动顶部阅读进度条 */
+.scroll-progress-bar {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 3px;
+  z-index: 60;
+  transform-origin: 0% 50%;
+  background: linear-gradient(90deg, #f59e0b 0%, #fbbf24 60%, #10b981 100%);
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  @keyframes grow-scroll-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+  .scroll-progress-bar {
+    animation: grow-scroll-progress linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+/* 7b. 原生 popover="auto" 右下角快捷询盘浮卡样式 */
+.quick-rfq-popover {
+  inset: auto 1.25rem 5.5rem auto;
+  margin: 0;
+  width: min(22rem, calc(100vw - 2rem));
+  border-radius: 1rem;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  background: #111827;
+  color: #f1f5f9;
+  padding: 1.25rem;
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transform: translateY(10px) scale(0.98);
+  transition: opacity 0.22s ease, transform 0.22s ease, overlay 0.22s allow-discrete,
+    display 0.22s allow-discrete;
+}
+
+.quick-rfq-popover:popover-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  .quick-rfq-popover:popover-open {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+}
+
+/* 动效降级保护 */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+  .scroll-progress-bar {
+    animation: none;
+    display: none;
+  }
+  details.mwg-details::details-content,
+  .quick-rfq-popover {
+    transition: none;
   }
 }
 

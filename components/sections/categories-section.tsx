@@ -1,149 +1,113 @@
 "use client";
 
+import { useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import Link from "next/link";
-import { motion } from "motion/react";
+import { attachmentsCatalog, type AttachmentCategory } from "@/lib/catalog";
+import type { Locale } from "@/i18n/routing";
+import { cn } from "@/lib/utils";
 
-const categories = [
-  {
-    key: "earthAuger",
-    href: "/attachments/earth-auger",
-    size: "large",
-    image:
-      "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&auto=format&fit=crop&q=60",
-  },
-  {
-    key: "hydraulicBreaker",
-    href: "/attachments/hydraulic-breaker",
-    size: "tall",
-    image:
-      "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&auto=format&fit=crop&q=60",
-  },
-  {
-    key: "grapple",
-    href: "/attachments/grapple",
-    size: "normal",
-    image:
-      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&auto=format&fit=crop&q=60",
-  },
-  {
-    key: "brushCutter",
-    href: "/attachments/brush-cutter",
-    size: "wide",
-    image:
-      "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&auto=format&fit=crop&q=60",
-  },
+const filterTabs: Array<{ id: "all" | AttachmentCategory; labelKey: string }> = [
+  { id: "all", labelKey: "allCategories" },
+  { id: "tiltrotators", labelKey: "tiltrotators" },
+  { id: "forestry-mulchers", labelKey: "forestryMulchers" },
+  { id: "breakers", labelKey: "hydraulicBreaker" },
+  { id: "augers", labelKey: "earthAuger" },
+  { id: "grapples", labelKey: "grapple" },
+  { id: "cutters", labelKey: "brushCutter" },
+  { id: "couplers", labelKey: "quickCoupler" },
 ];
 
-export default function CategoriesSection() {
+export default function CategoriesSection({ showAllByDefault = false }: { showAllByDefault?: boolean }) {
   const t = useTranslations("categories");
-  const locale = useLocale();
+  const locale = useLocale() as Locale;
+  const [selected, setSelected] = useState<"all" | AttachmentCategory>("all");
+
+  const filtered =
+    selected === "all"
+      ? attachmentsCatalog
+      : attachmentsCatalog.filter((item) => item.category === selected);
+
+  const visibleItems = showAllByDefault || selected !== "all" ? filtered : filtered.slice(0, 8);
 
   return (
-    <section className="bg-[#0a0f1a] py-20 md:py-28">
+    <section className="cv-auto bg-[#0a0f1a] py-20 md:py-24">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-12 text-3xl font-semibold tracking-tight text-white md:text-4xl"
-        >
-          {t("title")}
-        </motion.h2>
+        <div className="mb-8 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div className="max-w-2xl">
+            <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+              {t("title")}
+            </h2>
+            <p className="mt-3 text-base text-[#94a3b8]">{t("subtitle")}</p>
+          </div>
+          {!showAllByDefault && (
+            <Link
+              href={`/${locale}/attachments/`}
+              className="text-sm font-semibold text-[#f59e0b] hover:underline"
+            >
+              {t("browseAll")} &rarr;
+            </Link>
+          )}
+        </div>
 
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {/* Large cell - Earth Auger */}
-          <Link
-            href={`/${locale}${categories[0].href}`}
-            className="group relative overflow-hidden rounded-xl md:row-span-2"
-          >
-            <div className="aspect-[3/4] md:aspect-auto md:h-full">
-              <img
-                src={categories[0].image}
-                alt={t(categories[0].key)}
-                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1a]/90 via-[#0a0f1a]/30 to-transparent" />
-              <div className="absolute bottom-0 left-0 p-6">
-                <h3 className="mb-2 text-xl font-semibold text-white">
-                  {t(categories[0].key)}
-                </h3>
-                <span className="text-sm text-[#f59e0b]">
-                  {t("viewSeries")} &rarr;
+        {/* Filter Chips */}
+        <div className="mb-8 flex flex-wrap gap-2" role="tablist" aria-label={t("title")}>
+          {filterTabs.map((tab) => {
+            const active = selected === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setSelected(tab.id)}
+                className={cn(
+                  "rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors",
+                  active
+                    ? "border-[#f59e0b] bg-[#f59e0b] text-[#0a0f1a]"
+                    : "border-[rgba(148,163,184,0.2)] bg-[#111827] text-[#cbd5e1] hover:border-[#f59e0b]/50 hover:text-white"
+                )}
+              >
+                {t(tab.labelKey)}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {visibleItems.map((item) => (
+            <Link
+              key={item.slug}
+              href={`/${locale}/attachments/${item.slug}/`}
+              className="cq-card group flex flex-col overflow-hidden rounded-xl border border-[rgba(148,163,184,0.14)] bg-[#111827] transition-colors hover:border-[#f59e0b]/50"
+            >
+              <div className="relative aspect-[4/3] overflow-hidden bg-[#1a2332]">
+                <img
+                  src={item.image}
+                  alt={item.imageAlt[locale]}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <span className="absolute left-3 top-3 rounded-md bg-[#0a0f1a]/85 px-2 py-0.5 font-mono text-[11px] font-semibold text-[#f59e0b]">
+                  {item.sku}
                 </span>
               </div>
-            </div>
-          </Link>
-
-          {/* Tall cell - Hydraulic Breaker */}
-          <Link
-            href={`/${locale}${categories[1].href}`}
-            className="group relative overflow-hidden rounded-xl md:row-span-2"
-          >
-            <div className="aspect-[3/4] md:aspect-auto md:h-full">
-              <img
-                src={categories[1].image}
-                alt={t(categories[1].key)}
-                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1a]/90 via-[#0a0f1a]/30 to-transparent" />
-              <div className="absolute bottom-0 left-0 p-6">
-                <h3 className="mb-2 text-xl font-semibold text-white">
-                  {t(categories[1].key)}
+              <div className="flex flex-1 flex-col p-4">
+                <h3 className="text-base font-semibold text-white transition-colors group-hover:text-[#f59e0b]">
+                  {item.shortTitle[locale]}
                 </h3>
-                <span className="text-sm text-[#f59e0b]">
-                  {t("viewSeries")} &rarr;
-                </span>
+                <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#94a3b8]">
+                  {item.summary[locale]}
+                </p>
+                <div className="mt-auto flex items-center justify-between pt-4 text-xs">
+                  <span className="font-mono text-[#cbd5e1]">{item.carrierRange}</span>
+                  <span className="font-semibold text-[#f59e0b]">
+                    {t("viewSeries")} &rarr;
+                  </span>
+                </div>
               </div>
-            </div>
-          </Link>
-
-          {/* Normal cell - Grapple */}
-          <Link
-            href={`/${locale}${categories[2].href}`}
-            className="group relative overflow-hidden rounded-xl"
-          >
-            <div className="aspect-[4/3]">
-              <img
-                src={categories[2].image}
-                alt={t(categories[2].key)}
-                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1a]/90 via-[#0a0f1a]/30 to-transparent" />
-              <div className="absolute bottom-0 left-0 p-6">
-                <h3 className="mb-2 text-xl font-semibold text-white">
-                  {t(categories[2].key)}
-                </h3>
-                <span className="text-sm text-[#f59e0b]">
-                  {t("viewSeries")} &rarr;
-                </span>
-              </div>
-            </div>
-          </Link>
-
-          {/* Wide cell - Brush Cutter */}
-          <Link
-            href={`/${locale}${categories[3].href}`}
-            className="group relative overflow-hidden rounded-xl md:col-span-2 lg:col-span-1"
-          >
-            <div className="aspect-[16/9] lg:aspect-[4/3]">
-              <img
-                src={categories[3].image}
-                alt={t(categories[3].key)}
-                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1a]/90 via-[#0a0f1a]/30 to-transparent" />
-              <div className="absolute bottom-0 left-0 p-6">
-                <h3 className="mb-2 text-xl font-semibold text-white">
-                  {t(categories[3].key)}
-                </h3>
-                <span className="text-sm text-[#f59e0b]">
-                  {t("viewSeries")} &rarr;
-                </span>
-              </div>
-            </div>
-          </Link>
+            </Link>
+          ))}
         </div>
       </div>
     </section>

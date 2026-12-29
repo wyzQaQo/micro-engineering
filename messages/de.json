@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "title": "100Attach | Hydraulik-Tiltrotator & Forstmulcher für Bagger",
+    "description": "Hydraulische Tiltrotatoren (1,8–8 t), Kompaktlader-Forstmulcher, Hydraulikhämmer und Schnellwechsler. Technische Angebote direkt von 100Attach."
+  },
+  "nav": {
+    "products": "Anbaugeräte",
+    "allProducts": "Alle Anbaugeräte",
+    "blueOceanGroup": "Spezialserien (Neu)",
+    "coreGroup": "Kern-Hydraulikserien",
+    "industries": "Branchen",
+    "solutions": "Auswahlhilfe",
+    "about": "Qualität & Prüfung",
+    "contact": "Kontakt",
+    "getQuote": "Angebot anfordern",
+    "language": "Sprache"
+  },
+  "hero": {
+    "eyebrow": "HYDRAULISCHE ANBAUGERÄTE FÜR 1,8–8-TONNEN-BAGGER & KOMPAKTLADER",
+    "headline": "Hydraulik-Tiltrotatoren, Forstmulcher & Bagger-Anbaugeräte",
+    "subtext": "Präzisionsgefertigte Anbaugeräte aus verschleißfestem Stahl, vor dem Versand am Hydraulikprüfstand getestet. Passgenaue Abstimmung für Kubota, Bobcat, Takeuchi, CAT, JCB und Komatsu.",
+    "ctaPrimary": "Anbaugeräte ansehen",
+    "ctaSecondary": "Angebot anfordern",
+    "imageAlt": "Kompaktbagger im Einsatz mit einem hydraulischen Anbaugerät auf einer Tiefbaustelle"
+  },
+  "trustBar": {
+    "text": "Bolzenaufnahmen, S-Wechsler (S30 / S40 / S45) und universelle SAE-Kompaktladerplatten passend für führende Trägergeräte"
+  },
+  "featuredBlueOcean": {
+    "eyebrow": "SPEZIALSERIEN FÜR HÖHERE MASCHINENAUSLASTUNG",
+    "title": "Hydraulische Speziallösungen für moderne Bau- und Forstflotten",
+    "subtitle": "Entwickelt für Fachbetriebe im präzisen Kanalbau, Böschungsprofilieren und in der Gehölzpflege – ohne Umstieg auf größere Trägermaschinen.",
+    "badge": "Neue Serie",
+    "carrierLabel": "Trägerklasse",
+    "flowLabel": "Ölmenge",
+    "pressureLabel": "Max. Betriebsdruck",
+    "viewSpecs": "Technische Daten prüfen",
+    "requestMatch": "Aufnahme anfragen"
+  },
+  "categories": {
+    "title": "Komplettes Anbaugeräte-Programm",
+    "subtitle": "Filtern Sie nach Produktgruppe, um Einsatzgewicht, erforderliche Hydraulik-Ölmenge und passende Schnellwechsler-Schnittstellen zu vergleichen.",
+    "allCategories": "Alle Serien",
+    "tiltrotators": "Hydraulik-Tiltrotatoren",
+    "forestryMulchers": "Forstmulcher",
+    "earthAuger": "Hydraulik-Erdbohrer",
+    "hydraulicBreaker": "Hydraulikhammer",
+    "grapple": "Sortier- & Holzgreifer",
+    "brushCutter": "Schlegel- & Kreiselmulcher",
+    "trencher": "Hydraulik-Grabenfräse",
+    "quickCoupler": "Schnellwechsler",
+    "ripper": "Reißzahn",
+    "compactorPlate": "Anbauverdichter",
+    "viewSeries": "Spezifikationen ansehen",
+    "browseAll": "Gesamtkatalog öffnen"
+  },
+  "whyChooseUs": {
+    "eyebrow": "FERTIGUNGSSTANDARDS",
+    "title": "Für Zusatzhydraulik konstruiert. Unter Last geprüft.",
+    "body": "Jedes Tiltrotator-Gehäuse, jeder Mulchrotor und jeder Hydraulikhammer wird auf CNC-Bearbeitungszentren ausgespindelt, aus NM400/Hardox-Verschleißstahl gefertigt und vor dem Export auf Durchfluss und Betriebsdruck geprüft. Zu jedem Auftrag erhalten Sie Maß- und Hydraulikdatenblätter.",
+    "cta": "Prüfablauf ansehen",
+    "stats": {
+      "carrierRange": "Trägergeräte-Klasse",
+      "carrierRangeValue": "1,5–12 t",
+      "pressureTest": "Prüfstand-Abnahme",
+      "pressureTestValue": "100 %",
+      "quoteTurnaround": "Technische Rückmeldung",
+      "quoteTurnaroundValue": "24 Std.",
+      "compliance": "Technische Unterlagen",
+      "complianceValue": "CE 2006/42/EG"
+    }
+  },
+  "industries": {
+    "title": "Einsatzbereiche & Branchen",
+    "subtitle": "Abgestimmte Anbaugeräte-Pakete für Tiefbauunternehmen, Kommunalbetriebe, Forstteams und Abbruchspezialisten.",
+    "construction": "Tief- & Leitungsbau",
+    "forestry": "Forst- & Trassenpflege",
+    "landscaping": "GaLaBau & Planierarbeiten",
+    "demolition": "Selektiver Rückbau",
+    "agriculture": "Agrar- & Zaunbau",
+    "roadMaintenance": "Straßen- & Bankettpflege",
+    "explore": "Einsatzleitfaden öffnen"
+  },
+  "factory": {
+    "eyebrow": "FERTIGUNG & QUALITÄTSPRÜFUNG",
+    "title": "Reproduzierbare Passungen & dokumentierte Endprüfung",
+    "body": "Zuverlässiger Baustellenbetrieb hängt von exakten Bolzenpassungen, ausgewuchteten Rotoren und sauber montierten Hydraulikkreisen ab. Jedes Gerät durchläuft Maßprüfung, Schweißnahtkontrolle und geschlossene Druckprüfung vor der seetüchtigen Verpackung.",
+    "imageAlt": "CNC-Metallbearbeitung und Schweißarbeitsplatz für hydraulische Bagger-Anbaugeräte",
+    "features": {
+      "cnc": "CNC-Bohrbearbeitung für S30/S40/S45- und OEM-Bolzenaufnahmen",
+      "welding": "Hochfeste Struktur-Schweißung aus NM400/Hardox-Stahl",
+      "testing": "100 % Hydraulik-Durchfluss-, Druckbegrenzungs- und Dichtheitsprüfung",
+      "coating": "Strahlen, Korrosionsschutz-Grundierung und Exportverpackung"
+    },
+    "cta": "Qualitätsprozess ansehen"
+  },
+  "standards": {
+    "title": "Technische Dokumentation für den Export",
+    "subtitle": "Nachvollziehbare Lieferunterlagen für jede Sendung – sachliche Ingenieurdaten statt unbelegter Versprechen.",
+    "item1Title": "CE-Maschinenrichtlinie",
+    "item1Desc": "Konformitätserklärung und Betriebsanleitung nach Richtlinie 2006/42/EG auftragsbezogen verfügbar.",
+    "item2Title": "Hydraulik-Prüfprotokoll",
+    "item2Desc": "Dokumentierte Druck-, Durchfluss- und Dichtheitsprüfung zugeordnet zur Seriennummer.",
+    "item3Title": "Aufnahme- & Maßabgleich",
+    "item3Desc": "CAD-Abgleich von Bolzendurchmesser, Stielbreite und Achsabstand vor Fertigungsstart.",
+    "item4Title": "Verschleiß- & Dichtungssätze",
+    "item4Desc": "Standardisierte Hartmetall-Mulchzähne, Meißel und Dichtungssätze direkt mitbestellbar."
+  },
+  "faq": {
+    "title": "Häufige technische Auswahlfragen",
+    "subtitle": "Wichtige Hydraulik- und Aufnahmeprüfungen vor der Montage von Tiltrotatoren und Forstmulchern.",
+    "q1": "Welche Zusatzhydraulik benötigen Sie für einen 1,8–8-t-Tiltrotator?",
+    "a1": "Unsere Serien TR-30 und TR-60 lassen sich entweder über einen doppeltwirkenden Zusatzkreis mit Proportional-Steuerblock oder über zwei separate Zusatzkreise (360°-Endlosdrehung und ±40°-Schwenken) betreiben. Nennen Sie uns Ihren Baggertyp und die Ölmenge in l/min für die passende Auslegung.",
+    "q2": "Benötigt der Kompaktlader-Forstmulcher FM-1500 High-Flow-Hydraulik und Leckölleitung?",
+    "a2": "Ja. Für volles Drehmoment bis 180 mm Holzstärke empfehlen wir 85–150 l/min bei 200–250 bar sowie eine drucklose Leckölleitung direkt in den Hydrauliktank. Für leichteres Gestrüpp bieten wir Standard-Flow-Varianten (65–85 l/min) an.",
+    "q3": "Wie prüfen Sie die Kompatibilität mit Kubota, Bobcat, Takeuchi, CAT oder JCB?",
+    "a3": "Senden Sie uns Hersteller, Modell und Wechslersystem (Direktaufnahme, S30, S40, S45, Lehnhoff MS03/MS08 oder SAE-Kompaktladerplatte). Unser Technikteam sendet Ihnen vor Produktionsbeginn ein verbindliches Maßblatt zur Freigabe.",
+    "q4": "Welche Ersatz- und Verschleißteile sollten Flottenbetreiber direkt mitbestellen?",
+    "a4": "Für Forstmulcher empfehlen wir Ersatz-Hartmetallzähne, Befestigungsschrauben und Antriebsriemen. Für Hydraulikhämmer und Tiltrotatoren sind Dichtungssätze, Flachdichtkupplungen und Ersatzmeißel sinnvoll."
+  },
+  "ctaSection": {
+    "title": "Benötigen Sie ein Angebot für Ihren Maschinenpark?",
+    "body": "Teilen Sie uns Trägergerät, Ölmenge (l/min) und gewünschte Aufnahme mit. Unser technischer Vertrieb antwortet innerhalb von 24 Stunden mit Datenblatt und FOB/CIF-Angebot.",
+    "cta": "Anfrageformular öffnen",
+    "whatsapp": "WhatsApp-Direktkontakt: +1 (786) 408-2951",
+    "email": "E-Mail: sales@100attach.com"
+  },
+  "quickRfq": {
+    "triggerLabel": "Schnellanfrage",
+    "title": "Technischer Direktkontakt",
+    "subtitle": "Sprechen Sie direkt mit unserem Vertrieb für Aufnahmeprüfung, Ölmenge und FOB/CIF-Preise.",
+    "emailLabel": "Technischer Vertrieb (E-Mail)",
+    "whatsappLabel": "WhatsApp Fachberatung",
+    "responseNote": "Antwort in der Regel innerhalb von 24 Werktagstunden",
+    "openFullForm": "Vollständiges Anfrageformular",
+    "close": "Schließen"
+  },
+  "rfqForm": {
+    "title": "Technisches Angebot anfordern",
+    "subtitle": "Nennen Sie uns Ihr Trägergerät und die gewünschten Anbaugeräte. Wir prüfen Bolzenmaße und Hydraulikdaten vor der Angebotserstellung.",
+    "nameLabel": "Vor- und Nachname",
+    "namePlaceholder": "Markus Weber",
+    "companyLabel": "Unternehmen / Betrieb",
+    "companyPlaceholder": "Weber Tiefbau GmbH",
+    "emailLabel": "Geschäftliche E-Mail-Adresse",
+    "emailPlaceholder": "einkauf@unternehmen.de",
+    "emailError": "Bitte geben Sie eine gültige geschäftliche E-Mail-Adresse ein.",
+    "productLabel": "Gewünschtes Anbaugerät",
+    "carrierLabel": "Trägergerät, Modell & Einsatzgewicht",
+    "carrierPlaceholder": "z. B. Kubota KX057-5 (5,5 t), S40-Aufnahme, 75 l/min",
+    "quantityLabel": "Stückzahl & Zielhafen",
+    "quantityPlaceholder": "z. B. 2 Stück, CIF Hamburg oder Rotterdam",
+    "notesLabel": "Hydraulikdaten & Projektanforderungen",
+    "notesPlaceholder": "Bitte geben Sie Wechslertyp (Bolzen / S30 / S40 / S45 / SAE), Ölmenge, Leckölleitung oder Sonderwünsche an.",
+    "submit": "Anfragezusammenfassung erstellen",
+    "submitMailNote": "Mit dem Absenden erstellen Sie eine strukturierte E-Mail-Anfrage an sales@100attach.com sowie einen direkten WhatsApp-Link.",
+    "successTitle": "Ihre Anfragezusammenfassung ist bereit",
+    "successBody": "Wählen Sie Ihren bevorzugten Direktkanal, um die technischen Daten an unser Team zu senden:",
+    "sendEmailCta": "Per E-Mail senden (sales@100attach.com)",
+    "sendWhatsAppCta": "Per WhatsApp senden (+1 (786) 408-2951)",
+    "resetCta": "Angaben bearbeiten",
+    "requiredError": "Dieses Feld ist erforderlich."
+  },
+  "productDetail": {
+    "backToCatalog": "Zurück zu allen Anbaugeräten",
+    "specsTitle": "Technische Spezifikationen",
+    "featuresTitle": "Konstruktions- & Hydraulikmerkmale",
+    "applicationsTitle": "Typische Einsatzgebiete",
+    "selectionTitle": "Checkliste für Trägergerät & Hydraulik",
+    "relatedTitle": "Weitere hydraulische Anbaugeräte",
+    "quoteThis": "Angebot für dieses Modell anfordern",
+    "whatsappThis": "Fachfrage per WhatsApp stellen",
+    "specParam": "Parameter",
+    "specValue": "Spezifikation"
+  },
+  "footer": {
+    "tagline": "Hydraulik-Tiltrotatoren, Kompaktlader-Forstmulcher und Anbaugeräte für Minibagger – konzipiert für internationale Bau- und Forstbetriebe.",
+    "products": "Anbaugeräte",
+    "company": "Technik & Service",
+    "contact": "Direktvertrieb",
+    "copyright": "100Attach / Micro Engineering Machinery. Alle Rechte vorbehalten.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "emailLabel": "E-Mail",
+    "whatsappLabel": "WhatsApp",
+    "exportNote": "Weltweiter Exportversand (FOB / CIF / DDP auf Anfrage)"
+  }
+}

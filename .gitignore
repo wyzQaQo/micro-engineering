@@ -15,7 +15,14 @@
 
 # next.js
 /.next/
+/.open-next/
+/.wrangler/
 /out/
+
+# backup and temporary contact sheets
+*.bak*
+*_sheet*.jpg
+*_contact_sheet*.jpg
 
 # production
 /build

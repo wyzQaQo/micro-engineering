@@ -1,94 +1,188 @@
 {
   "metadata": {
-    "title": "Micro Engineering Machinery - Hydraulic Attachments for Mini Excavators & Skid Steers",
-    "description": "CE-certified hydraulic attachments for mini excavators and skid steer loaders. Breakers, augers, grapples, brush cutters. OEM customization available."
+    "title": "100Attach | Mini Excavator Tiltrotators & Mulchers",
+    "description": "Hydraulic tiltrotators (1.8-8t), skid steer forestry mulchers, breakers, augers & couplers engineered for compact machinery. Direct quotes from 100Attach."
   },
   "nav": {
-    "products": "Products",
+    "products": "Attachments",
+    "allProducts": "All Attachments",
+    "blueOceanGroup": "Featured Blue-Ocean Lines",
+    "coreGroup": "Core Hydraulic Lines",
     "industries": "Industries",
-    "solutions": "Solutions",
-    "resources": "Resources",
-    "about": "About",
+    "solutions": "Selection Guide",
+    "about": "Quality & QC",
     "contact": "Contact",
-    "getQuote": "Get a Quote"
+    "getQuote": "Request Quote",
+    "language": "Language"
   },
   "hero": {
-    "eyebrow": "CE CERTIFIED ATTACHMENTS MANUFACTURER",
-    "headline": "Hydraulic Attachments Built for Real Work",
-    "subtext": "Mini excavator and skid steer attachments engineered for construction, agriculture, and demolition professionals worldwide.",
-    "ctaPrimary": "Browse Attachments",
-    "ctaSecondary": "Get a Quote"
+    "eyebrow": "HYDRAULIC ATTACHMENTS FOR 1.8–8T EXCAVATORS & SKID STEERS",
+    "headline": "Hydraulic Tiltrotators, Mulchers & Compact Attachments",
+    "subtext": "Precision-machined hydraulic attachments built from wear-resistant steel and pressure-tested on hydraulic test benches before dispatch. Direct technical matching for Kubota, Bobcat, Takeuchi, CAT, JCB, and Komatsu carriers.",
+    "ctaPrimary": "Explore Attachments",
+    "ctaSecondary": "Request Spec Quote",
+    "imageAlt": "Compact mini excavator operating with a hydraulic attachment on a civil construction jobsite"
   },
   "trustBar": {
-    "text": "Trusted by equipment operators in 40+ countries"
+    "text": "Pin-on, S-type (S30 / S40 / S45), and universal SAE skid steer interfaces matched to major carrier brands"
+  },
+  "featuredBlueOcean": {
+    "eyebrow": "HIGH-UTILIZATION SPECIALTY SERIES",
+    "title": "Blue-Ocean Hydraulic Solutions for Modern Fleets",
+    "subtitle": "Engineered for contractors expanding into high-precision trenching, roadside grading, and vegetation management without upsizing carrier machines.",
+    "badge": "New Series",
+    "carrierLabel": "Carrier Class",
+    "flowLabel": "Hydraulic Flow",
+    "pressureLabel": "Max Pressure",
+    "viewSpecs": "Inspect Technical Specs",
+    "requestMatch": "Confirm Carrier Fit"
   },
   "categories": {
-    "title": "Product Categories",
+    "title": "Complete Attachment Lineup",
+    "subtitle": "Filter by attachment series to review carrier tonnage, auxiliary hydraulic flow requirements, and pin or coupler dimensions.",
+    "allCategories": "All Series",
+    "tiltrotators": "Hydraulic Tiltrotators",
+    "forestryMulchers": "Forestry Mulchers",
     "earthAuger": "Earth Auger",
     "hydraulicBreaker": "Hydraulic Breaker",
-    "grapple": "Grapple",
+    "grapple": "Rotating Grapple",
     "brushCutter": "Brush Cutter",
-    "trencher": "Trencher",
+    "trencher": "Hydraulic Trencher",
     "quickCoupler": "Quick Coupler",
-    "ripper": "Ripper",
+    "ripper": "Heavy-Duty Ripper",
     "compactorPlate": "Compactor Plate",
-    "viewSeries": "View Series"
+    "viewSeries": "View Specifications",
+    "browseAll": "Browse Full Catalog"
   },
   "whyChooseUs": {
-    "title": "Built Different. Built to Last.",
-    "body": "Every attachment is forged from high-grade steel, tested beyond rated capacity, and backed by a 24-month warranty. We do not cut corners because your downtime costs more than our margin.",
-    "cta": "Explore Our Factory",
+    "eyebrow": "ENGINEERING STANDARDS",
+    "title": "Built for Auxiliary Hydraulics. Tested Under Load.",
+    "body": "Every tiltrotator, mulcher drum, and breaker housing is line-bored on CNC machining centers, fabricated with NM400/Hardox wear plates, and validated on hydraulic flow-and-pressure benches before crating. We supply carrier pin charts and hydraulic relief drawings with every order.",
+    "cta": "Inspect QC Workflow",
     "stats": {
-      "attachmentsShipped": "Attachments Shipped",
-      "countriesServed": "Countries Served",
-      "yearsProduction": "Years in Production",
-      "certifications": "Certifications"
+      "carrierRange": "Carrier Weight Range",
+      "carrierRangeValue": "1.5–12 t",
+      "pressureTest": "Pre-Dispatch Bench Test",
+      "pressureTestValue": "100%",
+      "quoteTurnaround": "Engineering Reply SLA",
+      "quoteTurnaroundValue": "24 h",
+      "compliance": "Technical Dossier",
+      "complianceValue": "CE 2006/42/EC"
     }
   },
   "industries": {
     "title": "Industry Applications",
-    "construction": "Construction",
-    "agriculture": "Agriculture",
-    "landscaping": "Landscaping",
-    "demolition": "Demolition",
-    "forestry": "Forestry",
-    "roadMaintenance": "Road Maintenance",
-    "explore": "Explore Solutions"
+    "subtitle": "Matched attachment packages for utility contractors, municipal maintenance teams, forestry crews, and demolition specialists.",
+    "construction": "Utility & Civil Construction",
+    "forestry": "Forestry & Right-of-Way",
+    "landscaping": "Grading & Landscaping",
+    "demolition": "Selective Demolition",
+    "agriculture": "Fencing & Agriculture",
+    "roadMaintenance": "Roadside Maintenance",
+    "explore": "View Application Guide"
   },
   "factory": {
-    "title": "Where Quality Is Forged",
-    "body": "12,000 sqm production facility. CNC machining centers. Robotic welding. 100% pressure testing before shipment.",
+    "eyebrow": "MANUFACTURING & VERIFICATION",
+    "title": "Repeatable Tolerances & Pre-Shipment Verification",
+    "body": "Reliable attachment performance depends on pin-bore concentricity, rotor balance, and clean hydraulic assemblies. Each unit passes dimensional inspection, weld NDT checks, and closed-loop pressure testing prior to export packaging.",
+    "imageAlt": "CNC steel machining and precision welding station for excavator hydraulic attachment housings",
     "features": {
-      "cnc": "CNC Precision Machining",
-      "welding": "Automated Welding Lines",
-      "testing": "Hydraulic Pressure Testing",
-      "coating": "Shot Blasting & Powder Coating"
+      "cnc": "CNC Line-Boring for S30/S40/S45 & OEM Pin Ears",
+      "welding": "Structural Sub-Arc & MIG Welding on NM400/Hardox Steel",
+      "testing": "100% Hydraulic Flow, Relief Valve & Seal Pressure Testing",
+      "coating": "Shot Blasting, Zinc-Rich Primer & Export Crating"
     },
-    "cta": "See Full Factory Tour"
+    "cta": "Review Quality Process"
   },
-  "certificates": {
-    "title": "Certifications",
-    "iso9001": "ISO 9001",
-    "ce": "CE Certification",
-    "rohs": "RoHS Compliance",
-    "sgs": "SGS Verified"
+  "standards": {
+    "title": "Engineering & Export Documentation",
+    "subtitle": "Clear technical paperwork supplied per shipment—no inflated claims, only verifiable engineering data.",
+    "item1Title": "CE Machinery Directive File",
+    "item1Desc": "Declaration of Conformity & operator safety manual aligned with 2006/42/EC upon order.",
+    "item2Title": "Hydraulic Test Record",
+    "item2Desc": "Recorded test pressure, bypass flow, and leak inspection sheet matched to unit serial number.",
+    "item3Title": "Pin & Coupler Verification",
+    "item3Desc": "Pre-shipment CAD check of pin diameter, dipper width, and center-to-center spacing.",
+    "item4Title": "Wear Parts & Seal Kits",
+    "item4Desc": "Standardized carbide teeth, chisel tools, and Viton/PU seal kits stocked for spare orders."
+  },
+  "faq": {
+    "title": "Technical Selection Questions",
+    "subtitle": "Common engineering checks before pairing hydraulic tiltrotators and forestry mulchers to compact carriers.",
+    "q1": "What auxiliary hydraulic circuits are required for a 1.8–8t hydraulic tiltrotator?",
+    "a1": "Most 1.8–8t excavators can run our TR-30 and TR-60 tiltrotators using either a single double-acting auxiliary circuit paired with a proportional control kit or two dedicated auxiliary circuits (one for 360-degree rotation, one for +/-40-degree tilt). Share your carrier model and auxiliary flow rating in L/min so we match the valve block.",
+    "q2": "Does the FM-1500 skid steer forestry mulcher require high-flow hydraulics and a case drain?",
+    "a2": "Yes. For full mulching torque up to 180 mm hardwood limbs, we recommend 85–150 L/min at 200–250 bar with a dedicated low-pressure case drain line connected directly to the hydraulic tank. Standard-flow motor configurations (65–85 L/min) are available for lighter brush clearing.",
+    "q3": "How do you confirm bracket compatibility for Kubota, Bobcat, Takeuchi, CAT, or JCB machines?",
+    "a3": "Send your carrier brand, exact model, and coupler standard (pin-on, S30, S40, S45, Lehnhoff MS03/MS08, or SAE skid steer plate). Our engineering desk returns a pin-dimension verification sheet before production begins.",
+    "q4": "What spare wear components should fleet buyers order with initial shipments?",
+    "a4": "For forestry mulchers we recommend a spare set of tungsten carbide teeth, mounting bolts, and drive belts. For breakers and tiltrotators we recommend spare hydraulic seal kits, quick-disconnect flat-face couplers, and moil/chisel tools."
   },
   "ctaSection": {
-    "title": "Need a Quote for Your Fleet?",
-    "body": "Tell us your machine models and quantities. We will reply within 24 hours with pricing and compatibility confirmation.",
-    "cta": "Request a Quote",
-    "whatsapp": "Or WhatsApp Us"
+    "title": "Need Carrier Compatibility & Pricing for Your Fleet?",
+    "body": "Send your carrier model, auxiliary flow (L/min or GPM), and required coupler interface. Our engineering sales team replies within 24 hours with a matched specification sheet and FOB/CIF quote.",
+    "cta": "Open RFQ Form",
+    "whatsapp": "Message on WhatsApp: +1 (786) 408-2951",
+    "email": "Email sales@100attach.com"
+  },
+  "quickRfq": {
+    "triggerLabel": "Quick RFQ",
+    "title": "Direct Technical Quote",
+    "subtitle": "Speak directly with our hydraulic attachment desk for pin fitment, flow checks, and FOB/CIF pricing.",
+    "emailLabel": "Direct Engineering Email",
+    "whatsappLabel": "WhatsApp Technical Desk",
+    "responseNote": "Typical response within 24 business hours",
+    "openFullForm": "Open Full RFQ Form",
+    "close": "Close"
+  },
+  "rfqForm": {
+    "title": "Request a Technical Quotation",
+    "subtitle": "Provide your carrier details and attachment requirements. We verify pin geometry and hydraulic flow before quoting.",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Alex Morgan",
+    "companyLabel": "Company / Fleet Name",
+    "companyPlaceholder": "Northstar Civil Contractors",
+    "emailLabel": "Business Email",
+    "emailPlaceholder": "buyer@company.com",
+    "emailError": "Please enter a valid work email address.",
+    "productLabel": "Attachment of Interest",
+    "carrierLabel": "Carrier Brand, Model & Tonnage",
+    "carrierPlaceholder": "e.g., Kubota KX057-5 (5.5t), S40 coupler, 75 L/min aux flow",
+    "quantityLabel": "Estimated Quantity & Port",
+    "quantityPlaceholder": "e.g., 2 units, CIF Hamburg or Houston",
+    "notesLabel": "Hydraulic Specs & Project Notes",
+    "notesPlaceholder": "Specify coupler type (pin-on / S30 / S40 / S45 / SAE skid steer), auxiliary flow, case drain availability, or custom bracket requests.",
+    "submit": "Prepare Engineering Inquiry",
+    "submitMailNote": "Submitting prepares a structured inquiry email to sales@100attach.com and provides a direct WhatsApp summary link.",
+    "successTitle": "Inquiry Summary Ready",
+    "successBody": "Your structured technical specification is ready to send via your preferred direct channel below:",
+    "sendEmailCta": "Send via Email (sales@100attach.com)",
+    "sendWhatsAppCta": "Send via WhatsApp (+1 (786) 408-2951)",
+    "resetCta": "Edit Inquiry Details",
+    "requiredError": "This field is required."
+  },
+  "productDetail": {
+    "backToCatalog": "Back to All Attachments",
+    "specsTitle": "Engineering Specifications",
+    "featuresTitle": "Key Structural & Hydraulic Features",
+    "applicationsTitle": "Target Field Applications",
+    "selectionTitle": "Carrier Matching & Hydraulic Checklist",
+    "relatedTitle": "Related Hydraulic Attachments",
+    "quoteThis": "Request Quote for This Model",
+    "whatsappThis": "Ask Engineer on WhatsApp",
+    "specParam": "Parameter",
+    "specValue": "Specification"
   },
   "footer": {
-    "tagline": "Precision hydraulic attachments for mini excavators and skid steers.",
-    "products": "Products",
-    "company": "Company",
-    "contact": "Contact",
-    "copyright": "Micro Engineering Machinery. All rights reserved.",
+    "tagline": "Hydraulic tiltrotators, skid steer forestry mulchers, and compact excavator attachments engineered for international contractors and dealers.",
+    "products": "Attachments",
+    "company": "Engineering & Support",
+    "contact": "Direct Sales Desk",
+    "copyright": "100Attach / Micro Engineering Machinery. All rights reserved.",
     "privacy": "Privacy Policy",
-    "terms": "Terms of Service"
-  },
-  "whatsapp": {
-    "tooltip": "Chat on WhatsApp"
+    "terms": "Terms of Service",
+    "emailLabel": "Email",
+    "whatsappLabel": "WhatsApp",
+    "exportNote": "Global Export Shipping (FOB / CIF / DDP Options)"
   }
 }

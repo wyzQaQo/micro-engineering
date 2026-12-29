@@ -1,16 +1,7 @@
 import { defineRouting } from "next-intl/routing";
 
-export const locales = [
-  "en",
-  "de",
-  "es",
-  "ar",
-  "fr",
-  "pt",
-  "it",
-  "ru",
-  "pl",
-] as const;
+// 海外多语言站点核心市场：英语、德语、法语、西班牙语（严禁包含 zh）
+export const locales = ["en", "de", "fr", "es"] as const;
 
 export type Locale = (typeof locales)[number];
 
