@@ -87,6 +87,10 @@ export const industriesData: IndustryProfile[] = [
       "compactor-plate",
       "quick-coupler",
     ],
+    internalLinks: {
+      first: [{ slug: "tr-30-mini-excavator-tiltrotator", anchor: { en: "TR-30 Mini Excavator Hydraulic Tiltrotator (1.8–4.0 t)", de: "TR-30 Minibagger-Hydraulikschwenkvorrichtung (1,8–4,0 t)", fr: "Tiltrotateur hydraulique TR-30 pour mini-pelles (1,8–4,0 t)", es: "Tiltrotador hidráulico TR-30 para miniexcavadoras (1,8–4,0 t)" } }],
+      second: [{ slug: "trencher", anchor: { en: "Trencher HT-1200", de: "Grabenfräse HT-1200", fr: "Trancheuse HT-1200", es: "Zanjadora HT-1200" } }]
+    }
   },
   {
     slug: "forestry",
@@ -155,6 +159,10 @@ export const industriesData: IndustryProfile[] = [
       "grapple",
       "ripper",
     ],
+    internalLinks: {
+      first: [{ slug: "fm-1500-skid-steer-forestry-mulcher", anchor: { en: "FM-1500 Skid Steer Forestry Mulcher", de: "FM-1500 Forstmulcher für Radlader", fr: "Broyeur forestier FM-1500", es: "Mulchador forestal FM-1500" } }],
+      second: [{ slug: "grapple", anchor: { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" } }]
+    }
   },
   {
     slug: "landscaping",
@@ -223,6 +231,10 @@ export const industriesData: IndustryProfile[] = [
       "grapple",
       "brush-cutter",
     ],
+    internalLinks: {
+      first: [{ slug: "brush-cutter", anchor: { en: "Reinforced Brush Cutter BC-1200", de: "Verstärkter Freischneider BC-1200", fr: "Débroussailleuse BC-1200", es: "Desbrozadora BC-1200" } }],
+      second: [{ slug: "earth-auger", anchor: { en: "Planetary Hydraulic Auger EA-4500", de: "Planeten-Bohrantrieb EA-4500", fr: "Foreuse planétaire EA-4500", es: "Ahoyador planetario EA-4500" } }]
+    }
   },
   {
     slug: "demolition",
@@ -291,6 +303,10 @@ export const industriesData: IndustryProfile[] = [
       "quick-coupler",
       "ripper",
     ],
+    internalLinks: {
+      first: [{ slug: "hydraulic-breaker", anchor: { en: "Hydraulic Breaker MB-450", de: "Hydraulikhammer MB-450", fr: "Marteau hydraulique MB-450", es: "Martillo hidráulico MB-450" } }],
+      second: [{ slug: "ripper", anchor: { en: "High-Penetration Ripper ER-400", de: "Hochdurchdringender Reißzahn ER-400", fr: "Décompacteur ER-400", es: "Ripper de alta penetración ER-400" } }]
+    }
   },
   {
     slug: "agriculture",
@@ -359,6 +375,10 @@ export const industriesData: IndustryProfile[] = [
       "fm-1500-skid-steer-forestry-mulcher",
       "brush-cutter",
     ],
+    internalLinks: {
+      first: [{ slug: "earth-auger", anchor: { en: "Planetary Hydraulic Auger EA-4500", de: "Planeten-Bohrantrieb EA-4500", fr: "Foreuse planétaire EA-4500", es: "Ahoyador planetario EA-4500" } }],
+      second: [{ slug: "grapple", anchor: { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" } }]
+    }
   },
   {
     slug: "road-maintenance",
@@ -428,6 +448,10 @@ export const industriesData: IndustryProfile[] = [
       "compactor-plate",
       "hydraulic-breaker",
     ],
+    internalLinks: {
+      first: [{ slug: "compactor-plate", anchor: { en: "Hydraulic Plate Compactor CP-350", de: "Hydraulik-Plattenverdichter CP-350", fr: "Plaque vibrante CP-350", es: "Placa vibradora CP-350" } }],
+      second: [{ slug: "trencher", anchor: { en: "Trencher HT-1200", de: "Grabenfräse HT-1200", fr: "Trancheuse HT-1200", es: "Zanjadora HT-1200" } }]
+    }
   },
 ];
 
