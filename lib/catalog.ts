@@ -45,6 +45,10 @@ export interface AttachmentProduct {
   features: Record<Locale, string[]>;
   applications: Record<Locale, string[]>;
   selectionChecklist: Record<Locale, string[]>;
+  internalLinks: {
+    first: Array<{ slug: string; anchor: Record<Locale, string> }>;
+    second: Array<{ slug: string; anchor: Record<Locale, string> }>;
+  };
 }
 
 /**
