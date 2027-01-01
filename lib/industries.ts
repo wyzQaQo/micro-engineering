@@ -28,12 +28,7 @@ export const industriesData: IndustryProfile[] = [
       de: "Kompaktbagger beim Leitungs- und Tiefbau mit hydraulischen Anbaugeräten",
       fr: "Mini-pelle effectuant des travaux de tranchée VRD avec accessoires hydrauliques",
       es: "Miniexcavadora ejecutando zanjas de obra civil con implementos hidráulicos",
-    }
-  internalLinks: {
-    first: [productLink("tr-30-mini-excavator-tiltrotator", { en: "TR-30 Mini Excavator Hydraulic Tiltrotator (1.8–4.0 t)", de: "TR-30 Minibagger-Hydraulikschwenkvorrichtung (1,8–4,0 t)", fr: "Tiltrotateur hydraulique TR-30 (1,8–4,0 t)", es: "Tiltrotador hidráulico TR-30 (1,8–4,0 t)" })],
-    second: [productLink("trencher", { en: "Trencher HT-1200", de: "Grabenfräse HT-1200", fr: "Trancheuse HT-1200", es: "Zanjadora HT-1200" })],
-  },,
-,
+    },
     title: {
       en: "Utility & Civil Construction",
       de: "Tief- & Leitungsbau",
@@ -88,9 +83,9 @@ export const industriesData: IndustryProfile[] = [
       "quick-coupler",
     ],
     internalLinks: {
-      first: [{ slug: "tr-30-mini-excavator-tiltrotator", anchor: { en: "TR-30 Mini Excavator Hydraulic Tiltrotator (1.8–4.0 t)", de: "TR-30 Minibagger-Hydraulikschwenkvorrichtung (1,8–4,0 t)", fr: "Tiltrotateur hydraulique TR-30 pour mini-pelles (1,8–4,0 t)", es: "Tiltrotador hidráulico TR-30 para miniexcavadoras (1,8–4,0 t)" } }],
+      first: [{ slug: "tr-30-mini-excavator-tiltrotator", anchor: { en: "TR-30 Mini Excavator Hydraulic Tiltrotator (1.8–4.0 t)", de: "TR-30 Minibagger-Hydraulikschwenkvorrichtung (1,8–4,0 t)", fr: "Tiltrotateur hydraulique TR-30 (1,8–4,0 t)", es: "Tiltrotador hidráulico TR-30 (1,8–4,0 t)" } }],
       second: [{ slug: "trencher", anchor: { en: "Trencher HT-1200", de: "Grabenfräse HT-1200", fr: "Trancheuse HT-1200", es: "Zanjadora HT-1200" } }]
-    }
+    },
   },
   {
     slug: "forestry",
@@ -101,12 +96,7 @@ export const industriesData: IndustryProfile[] = [
       de: "High-Flow-Kompaktlader-Forstmulcher bei der Trassen- und Gehölzpflege",
       fr: "Broyeur forestier sur chargeuse compacte débroussaillant une emprise boisée",
       es: "Trituradora forestal para minicargadora despejando matorral y arbolado denso",
-    }
-  internalLinks: {
-    first: [productLink("fm-1500-skid-steer-forestry-mulcher", { en: "FM-1500 Skid Steer Forestry Mulcher", de: "FM-1500 Forstmulcher für Radlader", fr: "Broyeur forestier FM-1500", es: "Mulchador forestal FM-1500" })],
-    second: [productLink("grapple", { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" })],
-  },,
-,
+    },
     title: {
       en: "Forestry & Right-of-Way Clearing",
       de: "Forst- & Trassenpflege",
@@ -162,7 +152,7 @@ export const industriesData: IndustryProfile[] = [
     internalLinks: {
       first: [{ slug: "fm-1500-skid-steer-forestry-mulcher", anchor: { en: "FM-1500 Skid Steer Forestry Mulcher", de: "FM-1500 Forstmulcher für Radlader", fr: "Broyeur forestier FM-1500", es: "Mulchador forestal FM-1500" } }],
       second: [{ slug: "grapple", anchor: { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" } }]
-    }
+    },
   },
   {
     slug: "landscaping",
@@ -173,12 +163,7 @@ export const industriesData: IndustryProfile[] = [
       de: "Minibagger-Tiltrotator beim präzisen Planieren im Garten- und Landschaftsbau",
       fr: "Mini-pelle avec tiltrotateur hydraulique en nivellement paysager de précision",
       es: "Miniexcavadora con tiltrotator hidráulico realizando nivelación y paisajismo",
-    }
-  internalLinks: {
-    first: [productLink("brush-cutter", { en: "Reinforced Brush Cutter BC-1200", de: "Verstärkter Freischneider BC-1200", fr: "Débroussailleuse BC-1200", es: "Desbrozadora BC-1200" })],
-    second: [productLink("earth-auger", { en: "Planetary Hydraulic Auger EA-4500", de: "Planeten-Bohrantrieb EA-4500", fr: "Foreuse planétaire EA-4500", es: "Ahoyador planetario EA-4500" })],
-  },,
-,
+    },
     title: {
       en: "Grading & Landscaping",
       de: "GaLaBau & Planierarbeiten",
@@ -234,7 +219,7 @@ export const industriesData: IndustryProfile[] = [
     internalLinks: {
       first: [{ slug: "brush-cutter", anchor: { en: "Reinforced Brush Cutter BC-1200", de: "Verstärkter Freischneider BC-1200", fr: "Débroussailleuse BC-1200", es: "Desbrozadora BC-1200" } }],
       second: [{ slug: "earth-auger", anchor: { en: "Planetary Hydraulic Auger EA-4500", de: "Planeten-Bohrantrieb EA-4500", fr: "Foreuse planétaire EA-4500", es: "Ahoyador planetario EA-4500" } }]
-    }
+    },
   },
   {
     slug: "demolition",
@@ -245,12 +230,7 @@ export const industriesData: IndustryProfile[] = [
       de: "Schallgedämpfter Hydraulikhammer beim selektiven Betonabbruch auf einer Baustelle",
       fr: "Brise-roche hydraulique silencieux en démolition sélective de béton",
       es: "Martillo hidráulico silencioso realizando demolición selectiva de hormigón",
-    }
-  internalLinks: {
-    first: [productLink("hydraulic-breaker", { en: "Hydraulic Breaker MB-450", de: "Hydraulikhammer MB-450", fr: "Marteau hydraulique MB-450", es: "Martillo hidráulico MB-450" })],
-    second: [productLink("ripper", { en: "High-Penetration Ripper ER-400", de: "Hochdurchdringender Reißzahn ER-400", fr: "Décompacteur ER-400", es: "Ripper de alta penetración ER-400" })],
-  },,
-,
+    },
     title: {
       en: "Selective Demolition",
       de: "Selektiver Rückbau",
@@ -306,7 +286,7 @@ export const industriesData: IndustryProfile[] = [
     internalLinks: {
       first: [{ slug: "hydraulic-breaker", anchor: { en: "Hydraulic Breaker MB-450", de: "Hydraulikhammer MB-450", fr: "Marteau hydraulique MB-450", es: "Martillo hidráulico MB-450" } }],
       second: [{ slug: "ripper", anchor: { en: "High-Penetration Ripper ER-400", de: "Hochdurchdringender Reißzahn ER-400", fr: "Décompacteur ER-400", es: "Ripper de alta penetración ER-400" } }]
-    }
+    },
   },
   {
     slug: "agriculture",
@@ -317,12 +297,7 @@ export const industriesData: IndustryProfile[] = [
       de: "Hydraulischer Erdbohrer beim Bohren von Zaunpfostenlöchern in der Landwirtschaft",
       fr: "Tarière hydraulique forant des trous de piquets de clôture en exploitation agricole",
       es: "Ahoyador hidráulico perforando hoyos para cercado en explotación agrícola",
-    }
-  internalLinks: {
-    first: [productLink("earth-auger", { en: "Planetary Hydraulic Auger EA-4500", de: "Planeten-Bohrantrieb EA-4500", fr: "Foreuse planétaire EA-4500", es: "Ahoyador planetario EA-4500" })],
-    second: [productLink("grapple", { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" })],
-  },,
-,
+    },
     title: {
       en: "Fencing & Agriculture",
       de: "Agrar- & Zaunbau",
@@ -378,7 +353,7 @@ export const industriesData: IndustryProfile[] = [
     internalLinks: {
       first: [{ slug: "earth-auger", anchor: { en: "Planetary Hydraulic Auger EA-4500", de: "Planeten-Bohrantrieb EA-4500", fr: "Foreuse planétaire EA-4500", es: "Ahoyador planetario EA-4500" } }],
       second: [{ slug: "grapple", anchor: { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" } }]
-    }
+    },
   },
   {
     slug: "road-maintenance",
@@ -389,12 +364,7 @@ export const industriesData: IndustryProfile[] = [
       de: "Kompaktbagger mit Hydraulik-Tiltrotator TR-60 bei der Straßen- und Bankettpflege",
       fr: "Pelle compacte avec tiltrotateur TR-60 entretenant accotements et fossés routiers",
       es: "Excavadora compacta con tiltrotator TR-60 manteniendo cunetas y taludes viales",
-    }
-  internalLinks: {
-    first: [productLink("compactor-plate", { en: "Hydraulic Plate Compactor CP-350", de: "Hydraulik-Plattenverdichter CP-350", fr: "Plaque vibrante CP-350", es: "Placa vibradora CP-350" })],
-    second: [productLink("trencher", { en: "Trencher HT-1200", de: "Grabenfräse HT-1200", fr: "Trancheuse HT-1200", es: "Zanjadora HT-1200" })],
-  },,
-,
+    },
     title: {
       en: "Roadside & Municipal Maintenance",
       de: "Straßen- & Bankettpflege",
@@ -451,7 +421,7 @@ export const industriesData: IndustryProfile[] = [
     internalLinks: {
       first: [{ slug: "compactor-plate", anchor: { en: "Hydraulic Plate Compactor CP-350", de: "Hydraulik-Plattenverdichter CP-350", fr: "Plaque vibrante CP-350", es: "Placa vibradora CP-350" } }],
       second: [{ slug: "trencher", anchor: { en: "Trencher HT-1200", de: "Grabenfräse HT-1200", fr: "Trancheuse HT-1200", es: "Zanjadora HT-1200" } }]
-    }
+    },
   },
 ];
 

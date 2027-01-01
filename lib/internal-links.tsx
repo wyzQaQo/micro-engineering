@@ -8,6 +8,7 @@
  *  - 首段/次段各至少 1 条指向站内真实产品页的内链
  */
 
+import Link from "next/link";
 import type { Locale } from "@/i18n/routing";
 import { attachmentsCatalog, getAttachmentBySlug } from "@/lib/catalog";
 
@@ -45,7 +46,7 @@ export function renderLink(entry: LinkEntry | null, locale: Locale) {
   if (!entry) {
     return null;
   }
-  const href = `/attachments/${entry.slug}/`;
+  const href = `/${locale}/attachments/${entry.slug}/`;
   return (
     <Link
       key={entry.slug}
@@ -64,7 +65,7 @@ export function linkText(entry: LinkEntry | null, locale: Locale): string {
   if (!entry) {
     return "";
   }
-  return `<a href="/attachments/${entry.slug}/" class="text-[#f59e0b] hover:underline">${entry.anchor[locale]}</a>`;
+  return `<a href="/${locale}/attachments/${entry.slug}/" class="text-[#f59e0b] hover:underline">${entry.anchor[locale]}</a>`;
 }
 
 /**
