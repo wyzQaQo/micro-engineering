@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowLeft, CheckCircle2, MessageCircle } from "lucide-react";
 import { locales, type Locale } from "@/i18n/routing";
 import { attachmentsCatalog, getAttachmentBySlug } from "@/lib/catalog";
+import { productLink, renderLink } from "@/lib/internal-links";
 import { buildAbsoluteUrl, buildPageMetadata } from "@/lib/seo";
 import { siteConfig, buildWhatsAppUrl } from "@/lib/site-config";
 import PageShell from "@/components/page-shell";
@@ -113,7 +114,18 @@ export default async function AttachmentDetailPage({
               </h1>
 
               <p className="mt-4 text-base leading-relaxed text-[#cbd5e1]">
-                {product.summary[typedLocale]}
+                {product.summary[typedLocale]}{" "}
+                {product.internalLinks.first.map((entry) => {
+                  const linked = productLink(entry.slug, entry.anchor);
+                  return renderLink(linked, typedLocale);
+                })}
+              </p>
+
+              <p className="mt-2 text-base leading-relaxed text-[#cbd5e1]">
+                {product.internalLinks.second.map((entry) => {
+                  const linked = productLink(entry.slug, entry.anchor);
+                  return renderLink(linked, typedLocale);
+                })}
               </p>
 
               <div className="mt-6 grid grid-cols-2 gap-3 rounded-xl border border-[rgba(148,163,184,0.14)] bg-[#111827] p-4 sm:grid-cols-3">

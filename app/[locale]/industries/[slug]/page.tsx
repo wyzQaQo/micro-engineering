@@ -5,6 +5,7 @@ import { setRequestLocale } from "next-intl/server";
 import { locales, type Locale } from "@/i18n/routing";
 import { industriesData, getIndustryBySlug } from "@/lib/industries";
 import { attachmentsCatalog } from "@/lib/catalog";
+import { productLink, renderLink } from "@/lib/internal-links";
 import { buildPageMetadata } from "@/lib/seo";
 import PageShell from "@/components/page-shell";
 import CTASection from "@/components/sections/cta-section";
@@ -91,8 +92,20 @@ export default async function IndustryDetailPage({
               {industry.title[typedLocale]}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-[#cbd5e1]">
-              {industry.summary[typedLocale]}
+              {industry.summary[typedLocale]}{" "}
+              {industry.internalLinks.first.map((entry) => {
+                const linked = productLink(entry.slug, entry.anchor);
+                return renderLink(linked, typedLocale);
+              })}
             </p>
+
+            <p className="mt-2 text-base leading-relaxed text-[#cbd5e1]">
+              {industry.internalLinks.second.map((entry) => {
+                const linked = productLink(entry.slug, entry.anchor);
+                return renderLink(linked, typedLocale);
+              })}
+            </p>
+
             <h2 className="mt-8 text-lg font-semibold text-[#f59e0b]">
               {copy.challenges}
             </h2>

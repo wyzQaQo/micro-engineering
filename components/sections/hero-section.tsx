@@ -48,7 +48,13 @@ export default function HeroSection() {
             transition={{ duration: 0.45, delay: 0.16 }}
             className="max-w-[54ch] text-base leading-relaxed text-[#94a3b8] md:text-lg"
           >
-            {t("subtext")}
+            {t("subtext")}{" "}
+            <Link
+              href={`/${locale}/attachments/tr-30-mini-excavator-tiltrotator/`}
+              className="text-[#f59e0b] hover:underline"
+            >
+              {t("subtextLink")}
+            </Link>
           </motion.p>
 
           <motion.div

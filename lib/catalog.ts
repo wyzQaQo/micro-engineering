@@ -45,6 +45,10 @@ export interface AttachmentProduct {
   features: Record<Locale, string[]>;
   applications: Record<Locale, string[]>;
   selectionChecklist: Record<Locale, string[]>;
+  internalLinks: {
+    first: Array<{ slug: string; anchor: Record<Locale, string> }>;
+    second: Array<{ slug: string; anchor: Record<Locale, string> }>;
+  };
 }
 
 /**
@@ -65,7 +69,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "TR-30 Hydraulik-Tiltrotator für 1,8- bis 4-Tonnen-Minibagger mit 360-Grad-Drehung",
       fr: "Tiltrotateur hydraulique TR-30 pour mini-pelles de 1,8 à 4 tonnes avec rotation à 360 degrés",
       es: "Tiltrotator hidráulico TR-30 para miniexcavadoras de 1,8 a 4 toneladas con rotación continua de 360 grados",
-    },
+    }
+  internalLinks: {
+    first: [productLink("tr-60-compact-excavator-tiltrotator", { en: "TR-60 Compact Excavator Hydraulic Tiltrotator (4.5–8.0 t)", de: "TR-60 Kompaktbagger-Hydraulikschwenkvorrichtung (4,5–8,0 t)", fr: "Tiltrotateur hydraulique TR-60 pour pelles compactes (4,5–8,0 t)", es: "Tiltrotador hidráulico TR-60 para excavadoras compactas (4,5–8,0 t)" })],
+    second: [productLink("hydraulic-breaker", { en: "Hydraulic Breaker MB-450", de: "Hydraulikhammer MB-450", fr: "Marteau hydraulique MB-450", es: "Martillo hidráulico MB-450" })],
+  },,
+,
     carrierRange: "1.8–4.0 t",
     hydraulicFlow: "25–55 L/min",
     maxPressure: "250 bar",
@@ -193,7 +202,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "TR-60 Hydraulik-Tiltrotator mit Doppel-Schwenkzylindern und S40/S45-Schnellwechsler für 4,5- bis 8-Tonnen-Bagger",
       fr: "Tiltrotateur hydraulique TR-60 à double vérin d'inclinaison et attache S40 S45 pour pelles de 4,5 à 8 tonnes",
       es: "Tiltrotator hidráulico TR-60 con doble cilindro de inclinación y enganche S40 S45 para excavadoras de 4,5 a 8 toneladas",
-    },
+    }
+  internalLinks: {
+    first: [productLink("tr-30-mini-excavator-tiltrotator", { en: "TR-30 Mini Excavator Hydraulic Tiltrotator (1.8–4.0 t)", de: "TR-30 Minibagger-Hydraulikschwenkvorrichtung (1,8–4,0 t)", fr: "Tiltrotateur hydraulique TR-30 pour mini-pelles (1,8–4,0 t)", es: "Tiltrotador hidráulico TR-30 para miniexcavadoras (1,8–4,0 t)" })],
+    second: [productLink("fm-1500-skid-steer-forestry-mulcher", { en: "FM-1500 Skid Steer Forestry Mulcher", de: "FM-1500 Forstmulcher für Radlader", fr: "Broyeur forestier FM-1500", es: "Mulchador forestal FM-1500" })],
+  },,
+,
     carrierRange: "4.5–8.0 t",
     hydraulicFlow: "45–90 L/min",
     maxPressure: "250 bar",
@@ -322,7 +336,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "FM-1500 hydraulischer Kompaktlader-Forstmulcher mit feststehenden Hartmetallzähnen für High-Flow-Lader",
       fr: "Broyeur forestier hydraulique FM-1500 à dents carbure fixes pour chargeuses compactes haut débit",
       es: "Trituradora forestal hidráulica FM-1500 con dientes fijos de carburo para minicargadoras de alto caudal",
-    },
+    }
+  internalLinks: {
+    first: [productLink("grapple", { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" })],
+    second: [productLink("brush-cutter", { en: "Reinforced Brush Cutter BC-1200", de: "Verstärkter Freischneider BC-1200", fr: "Débroussailleuse BC-1200", es: "Desbrozadora BC-1200" })],
+  },,
+,
     carrierRange: "Skid Steer / CTL (High-Flow)",
     hydraulicFlow: "85–150 L/min",
     maxPressure: "250 bar",
@@ -451,7 +470,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "MB-450 schallgedämpfter Hydraulikhammer in Kastenbauweise für Minibagger",
       fr: "Brise-roche hydraulique silencieux MB-450 en caisson fermé pour mini-pelles",
       es: "Martillo hidráulico silencioso tipo caja MB-450 para miniexcavadoras",
-    },
+    }
+  internalLinks: {
+    first: [productLink("compactor-plate", { en: "Hydraulic Plate Compactor CP-350", de: "Hydraulik-Plattenverdichter CP-350", fr: "Plaque vibrante CP-350", es: "Placa vibradora CP-350" })],
+    second: [productLink("trencher", { en: "Trencher HT-1200", de: "Grabenfräse HT-1200", fr: "Trancheuse HT-1200", es: "Zanjadora HT-1200" })],
+  },,
+,
     carrierRange: "1.5–9.0 t",
     hydraulicFlow: "25–80 L/min",
     maxPressure: "160 bar",
@@ -540,7 +564,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "EA-4500 hydraulischer Planetengetriebe-Erdbohrer mit Bohrschnecke für Minibagger",
       fr: "Tarière hydraulique à réducteur planétaire EA-4500 avec vrille pour mini-pelles",
       es: "Ahoyador hidráulico planetario EA-4500 con barrena helicoidal para miniexcavadoras",
-    },
+    }
+  internalLinks: {
+    first: [productLink("quick-coupler", { en: "Quick Coupler QH-30", de: "Schnellwechsler QH-30", fr: "Attache rapide QH-30", es: "Acople rápido QH-30" })],
+    second: [productLink("grapple", { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" })],
+  },,
+,
     carrierRange: "1.5–8.0 t",
     hydraulicFlow: "30–85 L/min",
     maxPressure: "210 bar",
@@ -628,7 +657,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "RG-360 hydraulischer 360-Grad-Sortier- und Holzgreifer für Kompaktbagger",
       fr: "Grappin de tri et forestier rotatif hydraulique RG-360 à 360 degrés pour pelles compactes",
       es: "Pinza hidráulica giratoria 360 grados RG-360 para demolición y madera en excavadoras compactas",
-    },
+    }
+  internalLinks: {
+    first: [productLink("fm-1500-skid-steer-forestry-mulcher", { en: "FM-1500 Skid Steer Forestry Mulcher", de: "FM-1500 Forstmulcher für Radlader", fr: "Broyeur forestier FM-1500", es: "Mulchador forestal FM-1500" })],
+    second: [productLink("earth-auger", { en: "Planetary Hydraulic Auger EA-4500", de: "Planeten-Bohrantrieb EA-4500", fr: "Foreuse planétaire EA-4500", es: "Ahoyador planetario EA-4500" })],
+  },,
+,
     carrierRange: "2.0–9.0 t",
     hydraulicFlow: "30–70 L/min",
     maxPressure: "240 bar",
@@ -716,7 +750,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "BC-1200 hydraulischer Kreiselmulcher und Freischneider für Kompaktlader und Bagger",
       fr: "Débroussailleuse rotative hydraulique BC-1200 pour chargeuses compactes et mini-pelles",
       es: "Desbrozadora rotativa hidráulica BC-1200 para minicargadoras y miniexcavadoras",
-    },
+    }
+  internalLinks: {
+    first: [productLink("fm-1500-skid-steer-forestry-mulcher", { en: "FM-1500 Skid Steer Forestry Mulcher", de: "FM-1500 Forstmulcher für Radlader", fr: "Broyeur forestier FM-1500", es: "Mulchador forestal FM-1500" })],
+    second: [productLink("grapple", { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" })],
+  },,
+,
     carrierRange: "3.0–8.0 t / Skid Steer",
     hydraulicFlow: "55–95 L/min",
     maxPressure: "210 bar",
@@ -804,7 +843,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "HT-1200 hydraulische Ketten-Grabenfräse mit Räumschnecke für Kompaktlader",
       fr: "Trancheuse hydraulique à chaîne HT-1200 avec vis d'évacuation pour chargeuses compactes",
       es: "Zanjadora hidráulica de cadena HT-1200 con tornillo sinfín lateral para minicargadoras",
-    },
+    }
+  internalLinks: {
+    first: [productLink("hydraulic-breaker", { en: "Hydraulic Breaker MB-450", de: "Hydraulikhammer MB-450", fr: "Marteau hydraulique MB-450", es: "Martillo hidráulico MB-450" })],
+    second: [productLink("compactor-plate", { en: "Hydraulic Plate Compactor CP-350", de: "Hydraulik-Plattenverdichter CP-350", fr: "Plaque vibrante CP-350", es: "Placa vibradora CP-350" })],
+  },,
+,
     carrierRange: "2.5–8.0 t / Skid Steer",
     hydraulicFlow: "45–90 L/min",
     maxPressure: "210 bar",
@@ -892,7 +936,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "QC-40D hydraulischer Doppelverriegelungs-Schnellwechsler für Minibagger",
       fr: "Attache rapide hydraulique à double verrouillage QC-40D pour mini-pelles",
       es: "Enganche rápido hidráulico de doble bloqueo QC-40D para miniexcavadoras",
-    },
+    }
+  internalLinks: {
+    first: [productLink("hydraulic-breaker", { en: "Hydraulic Breaker MB-450", de: "Hydraulikhammer MB-450", fr: "Marteau hydraulique MB-450", es: "Martillo hidráulico MB-450" })],
+    second: [productLink("trencher", { en: "Trencher HT-1200", de: "Grabenfräse HT-1200", fr: "Trancheuse HT-1200", es: "Zanjadora HT-1200" })],
+  },,
+,
     carrierRange: "1.5–12.0 t",
     hydraulicFlow: "10–25 L/min",
     maxPressure: "250 bar",
@@ -980,7 +1029,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "ER-400 hochfester Einzel-Reißzahn aus Verschleißstahl für Kompakt- und Minibagger",
       fr: "Dent de déroctage renforcée ER-400 en acier anti-abrasion pour mini-pelles",
       es: "Ripper reforzado de un diente ER-400 en acero antidesgaste para miniexcavadoras",
-    },
+    }
+  internalLinks: {
+    first: [productLink("compactor-plate", { en: "Hydraulic Plate Compactor CP-350", de: "Hydraulik-Plattenverdichter CP-350", fr: "Plaque vibrante CP-350", es: "Placa vibradora CP-350" })],
+    second: [productLink("hydraulic-breaker", { en: "Hydraulic Breaker MB-450", de: "Hydraulikhammer MB-450", fr: "Marteau hydraulique MB-450", es: "Martillo hidráulico MB-450" })],
+  },,
+,
     carrierRange: "1.5–12.0 t",
     hydraulicFlow: "Mechanical (No Aux Required)",
     maxPressure: "N/A",
@@ -1068,7 +1122,12 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       de: "CP-350 hydraulischer Anbauverdichter für Minibagger und Kompaktbagger",
       fr: "Plaque vibrante hydraulique CP-350 pour mini-pelles et pelles compactes",
       es: "Placa compactadora vibratoria hidráulica CP-350 para excavadoras compactas",
-    },
+    }
+  internalLinks: {
+    first: [productLink("hydraulic-breaker", { en: "Hydraulic Breaker MB-450", de: "Hydraulikhammer MB-450", fr: "Marteau hydraulique MB-450", es: "Martillo hidráulico MB-450" })],
+    second: [productLink("trencher", { en: "Trencher HT-1200", de: "Grabenfräse HT-1200", fr: "Trancheuse HT-1200", es: "Zanjadora HT-1200" })],
+  },,
+,
     carrierRange: "2.0–10.0 t",
     hydraulicFlow: "35–85 L/min",
     maxPressure: "160 bar",
