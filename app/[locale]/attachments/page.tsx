@@ -75,7 +75,7 @@ export default async function AttachmentsCatalogPage({
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
             {meta.intro}{" "}
-            <Link href="/attachments/tr-30-mini-excavator-tiltrotator/" className="text-[#f59e0b] hover:underline">
+            <Link href={`/${typedLocale}/attachments/tr-30-mini-excavator-tiltrotator/`} className="text-[#f59e0b] hover:underline">
               {meta.introLink}
             </Link>
           </p>
