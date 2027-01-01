@@ -11,6 +11,7 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/routing";
 import { attachmentsCatalog, getAttachmentBySlug } from "@/lib/catalog";
+import { phaseBAnchors, type PhaseBSentence } from "@/lib/phase-b-links";
 
 export type LinkEntry = { slug: string; anchor: Record<Locale, string> };
 
@@ -66,6 +67,29 @@ export function linkText(entry: LinkEntry | null, locale: Locale): string {
     return "";
   }
   return `<a href="/${locale}/attachments/${entry.slug}/" class="text-[#f59e0b] hover:underline">${entry.anchor[locale]}</a>`;
+}
+
+/**
+ * 渲染 Phase B 的一句话产品内链（before + 链接 + after），用于非产品/非行业内容页的
+ * 首段 / 次段追加句。锚文本取 phaseBAnchors（含型号），目标为 `/${locale}/attachments/<slug>/`。
+ */
+export function renderSentence(sentence: PhaseBSentence, locale: Locale) {
+  const anchor = phaseBAnchors[sentence.slug] ?? {};
+  const entry = productLink(sentence.slug, anchor);
+  if (!entry) {
+    return null;
+  }
+  const before = sentence.before[locale];
+  // 法语 élision（l’Attache）与连字符结尾时不补空格
+  const joiner = /[’'-]$/.test(before) ? "" : " ";
+  return (
+    <>
+      {before}
+      {joiner}
+      {renderLink(entry, locale)}
+      {sentence.after[locale]}
+    </>
+  );
 }
 
 /**

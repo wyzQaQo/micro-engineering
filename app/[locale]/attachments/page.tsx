@@ -7,6 +7,8 @@ import PageShell from "@/components/page-shell";
 import FeaturedBlueOceanSection from "@/components/sections/featured-blue-ocean-section";
 import CategoriesSection from "@/components/sections/categories-section";
 import CTASection from "@/components/sections/cta-section";
+import { renderSentence } from "@/lib/internal-links";
+import { phaseBLinks } from "@/lib/phase-b-links";
 
 const catalogMeta: Record<Locale, { title: string; description: string; heading: string; intro: string; introLink: string }> = {
   en: {
@@ -78,6 +80,9 @@ export default async function AttachmentsCatalogPage({
             <Link href={`/${typedLocale}/attachments/tr-30-mini-excavator-tiltrotator/`} className="text-[#f59e0b] hover:underline">
               {meta.introLink}
             </Link>
+          </p>
+          <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
+            {renderSentence(phaseBLinks.attachments.second, typedLocale)}
           </p>
         </div>
       </section>
