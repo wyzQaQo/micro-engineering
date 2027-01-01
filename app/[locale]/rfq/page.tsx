@@ -4,6 +4,8 @@ import type { Locale } from "@/i18n/routing";
 import { buildPageMetadata } from "@/lib/seo";
 import PageShell from "@/components/page-shell";
 import RfqForm from "@/components/rfq-form";
+import { renderSentence } from "@/lib/internal-links";
+import { phaseBLinks } from "@/lib/phase-b-links";
 
 const rfqMeta: Record<Locale, { title: string; description: string }> = {
   en: {
@@ -51,11 +53,18 @@ export default async function RfqPage({
   const { locale } = await params;
   const { product } = await searchParams;
   setRequestLocale(locale);
+  const typedLocale = locale as Locale;
 
   return (
     <PageShell>
       <section className="bg-[#0a0f1a] py-14 md:py-20">
         <div className="mx-auto max-w-4xl px-4 md:px-8">
+          <p className="mb-3 max-w-3xl text-base leading-relaxed text-[#cbd5e1]">
+            {renderSentence(phaseBLinks.rfq.first, typedLocale)}
+          </p>
+          <p className="mb-8 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
+            {renderSentence(phaseBLinks.rfq.second, typedLocale)}
+          </p>
           <RfqForm defaultProductSlug={product} />
         </div>
       </section>

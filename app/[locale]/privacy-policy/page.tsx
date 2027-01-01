@@ -4,6 +4,8 @@ import type { Locale } from "@/i18n/routing";
 import { buildPageMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
 import PageShell from "@/components/page-shell";
+import { renderSentence } from "@/lib/internal-links";
+import { phaseBLinks } from "@/lib/phase-b-links";
 
 const privacyCopy: Record<Locale, { title: string; desc: string; heading: string; paragraphs: string[] }> = {
   en: {
@@ -81,8 +83,22 @@ export default async function PrivacyPolicyPage({
         <div className="mx-auto max-w-3xl px-4 md:px-8">
           <h1 className="text-3xl font-bold text-white md:text-4xl">{copy.heading}</h1>
           <div className="mt-6 space-y-4 text-base leading-relaxed text-[#cbd5e1]">
-            {copy.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
+            {copy.paragraphs.map((p, index) => (
+              <p key={p}>
+                {p}
+                {index === 0 ? (
+                  <>
+                    {" "}
+                    {renderSentence(phaseBLinks["privacy-policy"].first!, typedLocale)}
+                  </>
+                ) : null}
+                {index === 1 ? (
+                  <>
+                    {" "}
+                    {renderSentence(phaseBLinks["privacy-policy"].second, typedLocale)}
+                  </>
+                ) : null}
+              </p>
             ))}
           </div>
         </div>

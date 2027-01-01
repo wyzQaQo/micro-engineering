@@ -6,6 +6,8 @@ import { buildPageMetadata } from "@/lib/seo";
 import PageShell from "@/components/page-shell";
 import FaqSection from "@/components/sections/faq-section";
 import CTASection from "@/components/sections/cta-section";
+import { renderSentence } from "@/lib/internal-links";
+import { phaseBLinks } from "@/lib/phase-b-links";
 
 const solutionsCopy: Record<
   Locale,
@@ -109,6 +111,12 @@ export default async function SolutionsPage({
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
             {copy.intro}
+          </p>
+          <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
+            {renderSentence(phaseBLinks.solutions.first, typedLocale)}
+          </p>
+          <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
+            {renderSentence(phaseBLinks.solutions.second, typedLocale)}
           </p>
 
           <h2 className="mt-10 text-2xl font-semibold text-white">

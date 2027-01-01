@@ -636,7 +636,7 @@ export const attachmentsCatalog: AttachmentProduct[] = [
       es: ["Seleccione el par según la dureza del terreno (suelo o roca fracturada).", "Confirme diámetros de barrena y extensiones requeridas."],
     },
     internalLinks: {
-      first: [{ slug: "quick-coupler", anchor: { en: "Quick Coupler QH-30", de: "Schnellwechsler QH-30", fr: "Attache rapide QH-30", es: "Acople rápido QH-30" } }],
+      first: [{ slug: "quick-coupler", anchor: { en: "Quick Coupler QC-40D", de: "Schnellwechsler QC-40D", fr: "Attache rapide QC-40D", es: "Acople rápido QC-40D" } }],
       second: [{ slug: "grapple", anchor: { en: "Rotating Demolition & Timber Grapple RG-360", de: "Drehgreifer RG-360", fr: "Grappin tournant RG-360", es: "Pinza giratoria RG-360" } }]
     }
   },

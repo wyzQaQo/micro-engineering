@@ -6,6 +6,8 @@ import PageShell from "@/components/page-shell";
 import FactorySection from "@/components/sections/factory-section";
 import CertificatesSection from "@/components/sections/certificates-section";
 import CTASection from "@/components/sections/cta-section";
+import { renderSentence } from "@/lib/internal-links";
+import { phaseBLinks } from "@/lib/phase-b-links";
 
 const aboutCopy: Record<Locale, { seoTitle: string; seoDesc: string; heading: string; intro: string }> = {
   en: {
@@ -70,6 +72,12 @@ export default async function AboutPage({
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
             {copy.intro}
+          </p>
+          <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
+            {renderSentence(phaseBLinks.about.first, typedLocale)}
+          </p>
+          <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
+            {renderSentence(phaseBLinks.about.second, typedLocale)}
           </p>
         </div>
       </section>

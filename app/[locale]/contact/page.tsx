@@ -6,6 +6,8 @@ import { buildPageMetadata } from "@/lib/seo";
 import { siteConfig, buildWhatsAppUrl } from "@/lib/site-config";
 import PageShell from "@/components/page-shell";
 import RfqForm from "@/components/rfq-form";
+import { renderSentence } from "@/lib/internal-links";
+import { phaseBLinks } from "@/lib/phase-b-links";
 
 const contactCopy: Record<
   Locale,
@@ -98,6 +100,12 @@ export default async function ContactPage({
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
             {copy.intro}
+          </p>
+          <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
+            {renderSentence(phaseBLinks.contact.first, typedLocale)}
+          </p>
+          <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
+            {renderSentence(phaseBLinks.contact.second, typedLocale)}
           </p>
 
           <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
