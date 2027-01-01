@@ -15,6 +15,7 @@ const carrierBrands = [
 
 export default function TrustBar() {
   const t = useTranslations("trustBar");
+  const locale = useLocale();
 
   return (
     <section className="border-y border-[rgba(148,163,184,0.12)] bg-[#111827]">
