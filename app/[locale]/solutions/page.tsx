@@ -110,9 +110,7 @@ export default async function SolutionsPage({
             {copy.heading}
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
-            {copy.intro}
-          </p>
-          <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
+            {copy.intro}{" "}
             {renderSentence(phaseBLinks.solutions.first, typedLocale)}
           </p>
           <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#94a3b8]">
