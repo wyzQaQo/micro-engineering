@@ -73,7 +73,10 @@ export function linkText(entry: LinkEntry | null, locale: Locale): string {
  * 渲染 Phase B 的一句话产品内链（before + 链接 + after），用于非产品/非行业内容页的
  * 首段 / 次段追加句。锚文本取 phaseBAnchors（含型号），目标为 `/${locale}/attachments/<slug>/`。
  */
-export function renderSentence(sentence: PhaseBSentence, locale: Locale) {
+export function renderSentence(sentence: PhaseBSentence | undefined, locale: Locale) {
+  if (!sentence) {
+    return null;
+  }
   const anchor = phaseBAnchors[sentence.slug] ?? {};
   const entry = productLink(sentence.slug, anchor);
   if (!entry) {
