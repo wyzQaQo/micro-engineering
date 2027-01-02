@@ -26,7 +26,13 @@ export default function FeaturedBlueOceanSection() {
             {t("title")}
           </h2>
           <p className="mt-3 text-base leading-relaxed text-[#94a3b8]">
-            {t("subtitle")}
+            {t("subtitle")}{" "}
+            <Link
+              href={`/${locale}/attachments/fm-1500-skid-steer-forestry-mulcher/`}
+              className="text-[#f59e0b] hover:underline"
+            >
+              {t("subtitleLink")}
+            </Link>
           </p>
         </div>
 
